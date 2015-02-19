@@ -1,4 +1,3 @@
-##Details on LAM2 data tables
 Below you will find each control type provided by LibAddonMenu-2.0 and the detailed docs for each field in their data tables. This is an expansion of what may be found at the top of each control's Lua file.
 
 ###PANEL
