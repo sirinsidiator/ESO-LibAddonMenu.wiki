@@ -1,4 +1,3 @@
-## Exposed Methods on LAM2
 ### REGISTER ADDON PANEL
 
 Registers your addon with LibAddonMenu and creates a panel  
