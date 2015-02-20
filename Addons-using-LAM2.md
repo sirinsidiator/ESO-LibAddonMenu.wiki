@@ -132,6 +132,7 @@
 * [Taos AP Session](http://www.esoui.com/downloads/info833-TaosAPSession.html)
 * [TargetMaintenance 100010.1](http://www.esoui.com/downloads/info650-TargetMaintenance100010.1.html)
 * [TESO Ingame Messenger - TIM](http://www.esoui.com/downloads/info524-TESOIngameMessenger-TIM.html)
+* [The Noore Tools - Group Inviter](http://www.esoui.com/downloads/info938-TheNooreTools.html)
 * [Thurisaz Guild Info (for Update 5)](http://www.esoui.com/downloads/info807-ThurisazGuildInfoforUpdate5.html)
 * [TicTock](http://www.esoui.com/downloads/info813-TicTock.html)
 * [TiEmote Extended](http://www.esoui.com/downloads/info763-TiEmoteExtended.html)
