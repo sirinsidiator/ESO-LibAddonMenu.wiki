@@ -1,59 +1,216 @@
-* AIResearchGrid
-* AutoInvite
+###up to date (r16)
+* [Advanced Autoloot - Update / Fix](http://www.esoui.com/downloads/info831-AdvancedAutoloot-UpdateFix.html)
+* [Advanced Counter](http://www.esoui.com/downloads/info878-AdvancedCounter.html)
+* [AI Research Grid](http://http://www.esoui.com/downloads/info265-AIResearchGrid.html)
+* [AI Vampire Status](http://www.esoui.com/downloads/info340-AIVampireStatus.html)
+* [AT Finisher (Finish Him !!!)](http://www.esoui.com/downloads/info846-AT_FinisherFinishHim.html)
+* [AT Timer (Vet Arena AOE Helper)](http://www.esoui.com/downloads/info837-AT_TimerVetArenaAOEHelper.html)
+* [AUI - Advanced UI](http://www.esoui.com/downloads/info919-AUI-AdvancedUI.html)
+* [AutoInvite](http://www.esoui.com/downloads/info248-AutoInvite.html)
 * [AwesomeGuildStore](http://www.esoui.com/downloads/info695-AwesomeGuildStore.html)
-* Azurah
-* Clock
-* CombatCloud
-* CombatLogStatistics
-* CraftingStations
-* CraftResearchTimer
-* ddDataDaedra
-* Destinations
-* Dustman
-* EMM
-* FCMQT
-* FCOItemSaver
-* FoundryTacticalCombat
-* GreymindQuickSlotBar
-* HarvestMap
-* InventoryGridView
-* InventoryItemBorders
-* ItemSaver
-* KhrillMerlinTheEnchanter
-* Librarian
-* LootDrop
-* LoreBooks
-* LostTreasure
-* MiniMap
-* MyStatusWindow
-* pChat
-* PersonalAssistant
-* PL_CombatIndicator
+* [Azurah - Interface Enhanced (for Update 5)](http://www.esoui.com/downloads/info602-Azurah-InterfaceEnhancedforUpdate5.html)
+* [Bank Manager Revived](http://www.esoui.com/downloads/info753-BankManagerRevived.html)
+* [CapsLOCK 100010.1](http://www.esoui.com/downloads/info653-CapsLOCK100010.1.html)
+* [CDG Bank Stacker](http://www.esoui.com/downloads/info430-CDGBankStacker.html)
+* [ChatStamp](http://www.esoui.com/downloads/info674-ChatStamp.html)
+* [Circonians ChatIt](http://www.esoui.com/downloads/info673-CirconiansChatIt.html)
+* [Circonians Click4Info](http://www.esoui.com/downloads/info786-CirconiansClick4Info.html)
+* [Circonians FilterIt](http://www.esoui.com/downloads/info871-CirconiansFilterIt.html)
+* [Circonians JunkIt Loot Manager](http://www.esoui.com/downloads/info661-CirconiansJunkItLootManager.html)
+* [Circonians LootIt](http://www.esoui.com/downloads/info828-CirconiansLootIt.html)
+* [Circonians SortIt](http://www.esoui.com/downloads/info800-CirconiansSortIt.html)
+* [Circonians TweakIt](http://www.esoui.com/downloads/info908-CirconiansTweakIt.html)
+* [Clock - Tamriel Standard Time](http://www.esoui.com/downloads/info241-Clock-TamrielStandardTime.html)
+* [Combat Cloud](http://www.esoui.com/downloads/info281-CombatCloud.html)
+* [Combat Indicator](http://www.esoui.com/downloads/info121-CombatIndicator.html)
+* [Combat Log Statistics (CLS)](http://www.esoui.com/downloads/info23-CombatLogStatisticsCLS.html)
+* [Combat Reticle](http://www.esoui.com/downloads/info660-CombatReticle.html)
+* [CompassMaintenance 100010.1](http://www.esoui.com/downloads/info652-CompassMaintenance100010.1.html)
+* [Craft Research Timer](http://www.esoui.com/downloads/info81-CraftResearchTimer.html)
+* [CraftCompare Updated](http://www.esoui.com/downloads/info773-CraftCompareUpdated.html)
+* [Crafting Material Level Display Updated](http://www.esoui.com/downloads/info758-CraftingMaterialLevelDisplayUpdated.html)
+* [Crafting Stations](http://www.esoui.com/downloads/info668-CraftingStations.html)
+* [Crafting Swit](http://http://www.esoui.com/downloads/info825-CraftingSwit.html)
+* [CurvyHud](http://www.esoui.com/downloads/info498-CurvyHud.html)
+* [CyroSiege](http://www.esoui.com/downloads/info703-CyroSiege.html)
+* [Deome's Damn Chatbox](http://www.esoui.com/downloads/info867-DeomesDamnChatbox.html)
+* [Deome's DataDaedra](http://www.esoui.com/downloads/info599-DeomesDataDaedra.html)
+* [Deome's ddShopkeeper](http://www.esoui.com/downloads/info809-DeomesddShopkeeper.html)
+* [Destinations](http://www.esoui.com/downloads/info667-Destinations.html)
+* [Dialog Tweaks (for Update 5)](http://www.esoui.com/downloads/info624-DialogTweaksforUpdate5.html)
+* [DoItAll with FCO ItemSaver support](http://www.esoui.com/downloads/info870-DoItAllwithFCOItemSaversupport.html)
+* [Dominoid's Immersive Things](http://www.esoui.com/downloads/info805-DominoidsImmersiveThings.html)
+* [Dustman](http://www.esoui.com/downloads/info97-Dustman.html)
+* [DynamicConfig](http://www.esoui.com/downloads/info438-DynamicConfig.html)
+* [EMM - Eso Minimap (Discontinued)](http://www.esoui.com/downloads/info643-EMM-EsoMinimapDiscontinued.html)
+* [English POI and Keep Names](http://www.esoui.com/downloads/info499-EnglishPOIandKeepNames.html)
+* [Equipment Level (for Update 5)](http://www.esoui.com/downloads/info625-EquipmentLevelforUpdate5.html)
+* [ESO Toolbox](http://www.esoui.com/downloads/info176-ESOToolbox.html)
+* [FCO Chat Tab Brain](http://www.esoui.com/downloads/info696-FCOChatTabBrain.html)
+* [FCO ItemSaver](http://www.esoui.com/downloads/info630-FCOItemSaver.html)
+* [FCO Lockpicker](http://www.esoui.com/downloads/info909-FCOLockpicker.html)
+* [Flagrick's durability](http://www.esoui.com/downloads/info419-Flagricksdurability.html)
+* [Flowers She Likes](http://www.esoui.com/downloads/info933-FlowersSheLikes.html)
+* [Foundry Tactical Combat](http://www.esoui.com/downloads/info28-FoundryTacticalCombat.html)
+* [Game Information](http://www.esoui.com/downloads/info478-GameInformation.html)
+* [Greymind Quick Slot Bar](http://www.esoui.com/downloads/info258-GreymindQuickSlotBar.html)
+* [Guild Notificator](http://www.esoui.com/downloads/info780-GuildNotificator.html)
+* [Guild Store Search Extended Tooltip fix](http://www.esoui.com/downloads/info904.html)
+* [Guild Tools [En/Fr] Classic](http://www.esoui.com/downloads/info884-GuildToolsEnFrClassic.html)
+* [GuildAnnouncer](http://www.esoui.com/downloads/info876-GuildAnnouncer.html)
+* [Harven's AS to LAM adapter](http://www.esoui.com/downloads/info937-HarvensAStoLAMadapter.html)
+* [HarvestMap (EsoheadMarkers)](http://www.esoui.com/downloads/info57-HarvestMapEsoheadMarkers.html)
+* [Healers Group Frame](http://www.esoui.com/downloads/info816-HealersGroupFrame.html)
+* [HeatMapR (+Fog Of War)](http://www.esoui.com/downloads/info482-HeatMapRFogOfWar.html)
+* [Hello World](http://www.esoui.com/downloads/info934-HelloWorld.html)
+* [Imperialization](http://www.esoui.com/downloads/info550-Imperialization.html)
+* [Inventory Grid View](http://www.esoui.com/downloads/info65-InventoryGridView.html)
+* [Inventory Item Borders (for Update 5)](http://www.esoui.com/downloads/info626-InventoryItemBordersforUpdate5.html)
+* [Inventory Space Display](http://www.esoui.com/downloads/info222-InventorySpaceDisplay.html)
+* [Item Condition Alert](http://www.esoui.com/downloads/info240-ItemConditionAlert.html)
+* [Item Saver](http://www.esoui.com/downloads/info300-ItemSaver.html)
+* [iView](http://www.esoui.com/downloads/info722-iView.html)
+* [JMGuildSaleHistoryTracker](http://www.esoui.com/downloads/info930-JMGuildSaleHistoryTracker.html)
+* [JPGScreenshot](http://www.esoui.com/downloads/info683-JPGScreenshot.html)
+* [Khrill Crafting Post-It](http://www.esoui.com/downloads/info819-KhrillCraftingPost-It.html)
+* [Khrill Death Alarm](http://www.esoui.com/downloads/info787-KhrillDeathAlarm.html)
+* [Khrill Helm Control](http://www.esoui.com/downloads/info488-KhrillHelmControl.html)
+* [Khrill Language Selector](http://www.esoui.com/downloads/info824-KhrillLanguageSelector.html)
+* [Librarian Book Manager](http://www.esoui.com/downloads/info188-LibrarianBookManager.html)
+* [Lootdrop, Continued (All in One)](http://www.esoui.com/downloads/info35-LootdropContinuedAllinOne.html)
+* [LoreBooks](http://www.esoui.com/downloads/info288-LoreBooks.html)
+* [Lost Treasure](http://www.esoui.com/downloads/info561-LostTreasure.html)
+* [Lui Extended](http://www.esoui.com/downloads/info818-LuiExtended.html)
+* [Luminary - BankerShutUp](http://www.esoui.com/downloads/info427-Luminary-BankerShutUp.html)
+* [Luminary - FishMe (for Update 5)](http://www.esoui.com/downloads/info881-Luminary-FishMeforUpdate5.html)
+* [MailR](http://www.esoui.com/downloads/info226-MailR.html)
+* [Master Merchant](http://www.esoui.com/downloads/info928-MasterMerchant.html)
+* [Merlin the Enchanter](http://www.esoui.com/downloads/info659-MerlintheEnchanter.html)
+* [MiniMap by Fyrakin](http://www.esoui.com/downloads/info605-MiniMapbyFyrakin.html)
+* [MobileBank Extended](http://www.esoui.com/downloads/info545-MobileBankExtended.html)
+* [MotD - Message Of The Day](http://www.esoui.com/downloads/info829-MotD-MessageOfTheDay.html)
+* [No, thank you!](http://www.esoui.com/downloads/info865-Nothankyou.html)
+* [NooreTools - Group Inviter](http://www.esoui.com/downloads/info762-NooreTools-GroupInviter.html)
+* [Omni Stats](http://www.esoui.com/downloads/info863-OmniStats.html)
+* [Pawksickles Updated](http://www.esoui.com/downloads/info723-PawksicklesUpdated.html)
+* [pChat](http://www.esoui.com/downloads/info93-pChat.html)
+* [PersonalAssistant](http://www.esoui.com/downloads/info381-PersonalAssistant.html)
+* [Photographer](http://www.esoui.com/downloads/info371-Photographer.html)
+* [PinKiller](http://www.esoui.com/downloads/info190-PinKiller.html)
+* [PL Research Timers](http://www.esoui.com/downloads/info180-PLResearchTimers.html)
+* [pNames](http://www.esoui.com/downloads/info243-pNames.html)
+* [Pointificator](http://www.esoui.com/downloads/info877-Pointificator.html)
 * [Potion Maker](http://www.esoui.com/downloads/info405-PotionMaker.html)
-* PriceTracker
-* PublicDungeonChampions
-* QuickEnchanter
-* RAETIA_InfoHub
-* ResearchAssistant
-* ResearchBuddy
-* Shopkeeper
-* ShowMotifs
-* SkyShards
-* SlightlyImprovedAttributeBars
-* SlightlyImprovedExperienceBar
+* [Price Tracker Updated](http://www.esoui.com/downloads/info874-PriceTrackerUpdated.html)
+* [PublicDungeonChampions](http://www.esoui.com/downloads/info761-PublicDungeonChampions.html)
+* [Quick Enchanter](http://www.esoui.com/downloads/info669-QuickEnchanter.html)
+* [QuickCompass](http://www.esoui.com/downloads/info897-QuickCompass.html)
+* [Rainbow Reticle (for Update 5)](http://www.esoui.com/downloads/info600-RainbowReticleforUpdate5.html)
+* [Rare Fish Tracker](http://www.esoui.com/downloads/info665-RareFishTracker.html)
+* [Research Assistant](http://www.esoui.com/downloads/info111-ResearchAssistant.html)
+* [Research Buddy 2](http://www.esoui.com/downloads/info832-ResearchBuddy2.html)
+* [Scripter - Text UI & Notifications](http://www.esoui.com/downloads/info793-Scripter-TextUINotifications.html)
+* [Sheath Weapon](http://www.esoui.com/downloads/info901-SheathWeapon.html)
+* [Shissu's Guild Tools](http://www.esoui.com/downloads/info910-ShissusGuildTools.html)
+* [Shissu's LUA Memory](http://www.esoui.com/downloads/info883-ShissusLUAMemory.html)
+* [Shissu's PvP Booster](http://www.esoui.com/downloads/info882-ShissusPvPBooster.html)
+* [Show Motifs](http://www.esoui.com/downloads/info298-ShowMotifs.html)
+* [Simple Chat Bubbles - Revived](http://www.esoui.com/downloads/info720-SimpleChatBubbles-Revived.html)
+* [SitRep](http://www.esoui.com/downloads/info920-SitRep.html)
+* [SkyShards](http://www.esoui.com/downloads/info128-SkyShards.html)
+* [Slightly Improved Attribute Bars](http://www.esoui.com/downloads/info72-SlightlyImprovedAttributeBars.html)
+* [Slightly Improved Experience Bar](http://www.esoui.com/downloads/info73-SlightlyImprovedExperienceBar.html)
+* [SlowDialogs](http://www.esoui.com/downloads/info66-SlowDialogs.html)
 * [Social Indicators](http://www.esoui.com/downloads/info276-SocialIndicators.html)
-* SousChef
-* Srendarr
-* Stratejacket_Controller_Support
-* Tim
-* VampireStatus
-* VampireStatus
+* [Sorcerer Helper](http://www.esoui.com/downloads/info853-SorcererHelper.html)
+* [Sous Chef - Provisioning Helper](http://www.esoui.com/downloads/info163-SousChef-ProvisioningHelper.html)
+* [Srendarr - Aura, Buff & Debuff Tracker (for Update 5)](http://www.esoui.com/downloads/info655-Srendarr-AuraBuffDebuffTrackerforUpdate5.html)
+* [Stacked](http://www.esoui.com/downloads/info896-Stacked.html)
+* [Stock Up](http://www.esoui.com/downloads/info705-StockUp.html)
+* [Stratejacket Controller Support](http://www.esoui.com/downloads/info77-StratejacketControllerSupport.html)
+* [T's Combat Stats (for Update 5)](http://www.esoui.com/downloads/info856-TsCombatStatsforUpdate5.html)
+* [Taos AP Session](http://www.esoui.com/downloads/info833-TaosAPSession.html)
+* [TargetMaintenance 100010.1](http://www.esoui.com/downloads/info650-TargetMaintenance100010.1.html)
+* [TESO Ingame Messenger - TIM](http://www.esoui.com/downloads/info524-TESOIngameMessenger-TIM.html)
+* [Thurisaz Guild Info (for Update 5)](http://www.esoui.com/downloads/info807-ThurisazGuildInfoforUpdate5.html)
+* [TicTock](http://www.esoui.com/downloads/info813-TicTock.html)
+* [TiEmote Extended](http://www.esoui.com/downloads/info763-TiEmoteExtended.html)
+* [TradesMan](http://www.esoui.com/downloads/info842-TradesMan.html)
+* [TrueExploration](http://www.esoui.com/downloads/info500-TrueExploration.html)
+* [UnstuffMyBags](http://www.esoui.com/downloads/info640-UnstuffMyBags.html)
+* [Vendors 100010.3](http://www.esoui.com/downloads/info649-Vendors100010.3.html)
 * [Votan's Fisherman](http://www.esoui.com/downloads/info918-VotansFisherman.html)
-* WeaponChargeAlert
-* ZAM_BuffDisplay
-* ZAM_ReactionColors
-* ZAM_Stats
-* ZAM_UnitFrames
+* [Weapon Charge Alert](http://www.esoui.com/downloads/info90-WeaponChargeAlert.html)
+* [Wykkyd Core Libraries](http://www.esoui.com/downloads/info770-WykkydCoreLibraries.html)
+* [Wykkyd Suite Manager ](http://www.esoui.com/downloads/info759-WykkydSuiteManager.html)
+* [Wykkyd's Achievement Tracker](http://www.esoui.com/downloads/info752-WykkydsAchievementTracker.html)
+* [Wykkyd's Auto Repair](http://www.esoui.com/downloads/info744-WykkydsAutoRepair.html)
+* [Wykkyd's Dialog Tweaks](http://www.esoui.com/downloads/info748-WykkydsDialogTweaks.html)
+* [Wykkyd's Enhanced Chat](http://www.esoui.com/downloads/info733-WykkydsEnhancedChat.html)
+* [Wykkyd's Enhanced HUD](http://www.esoui.com/downloads/info734-WykkydsEnhancedHUD.html)
+* [Wykkyd's Equipment Borders](http://www.esoui.com/downloads/info750-WykkydsEquipmentBorders.html)
+* [Wykkyd's Equipment Level](http://www.esoui.com/downloads/info749-WykkydsEquipmentLevel.html)
+* [Wykkyd's Framework](http://www.esoui.com/downloads/info8-WykkydsFramework.html)
+* [Wykkyd's Full Immersion](http://www.esoui.com/downloads/info48-WykkydsFullImmersion.html)
+* [Wykkyd's Gaming Suite](http://www.esoui.com/downloads/info76-WykkydsGamingSuite.html)
+* [Wykkyd's Image Viewer](http://www.esoui.com/downloads/info735-WykkydsImageViewer.html)
+* [Wykkyd's Lib Silencer](http://www.esoui.com/downloads/info738-WykkydsLibSilencer.html)
+* [Wykkyd's Loot Manager](http://www.esoui.com/downloads/info771-WykkydsLootManager.html)
+* [Wykkyd's Macros](http://www.esoui.com/downloads/info736-WykkydsMacros.html)
+* [Wykkyd's Mailbox](http://www.esoui.com/downloads/info20-WykkydsMailbox.html)
+* [Wykkyd's Multi-Screen](http://www.esoui.com/downloads/info739-WykkydsMulti-Screen.html)
+* [Wykkyd's Outfitter](http://www.esoui.com/downloads/info52-WykkydsOutfitter.html)
+* [Wykkyd's Quest Tracker](http://www.esoui.com/downloads/info13-WykkydsQuestTracker.html)
+* [Wykkyd's Sound Preview](http://www.esoui.com/downloads/info776-WykkydsSoundPreview.html)
+* [Wykkyd's Toolbar](http://www.esoui.com/downloads/info737-WykkydsToolbar.html)
+* [YADE - Yet Another Dice Emulator](http://www.esoui.com/downloads/info69-YADE-YetAnotherDiceEmulator.html)
+* [ZAM BuffDisplay](http://www.esoui.com/downloads/info74-ZAMBuffDisplay.html)
+* [ZAM Stats](http://www.esoui.com/downloads/info6-ZAMStats.html)
+* [ZAM UnitFrames + ReactionColors](http://www.esoui.com/downloads/info19-ZAMUnitFramesReactionColors.html)
 
-**Outdated**
+###Outdated
+
+**r15**
+* [Mount Feed Timer (Unofficial)](http://www.esoui.com/downloads/info815-MountFeedTimerUnofficial.html)
+
+**r14**
+* [AlignGrid](http://www.esoui.com/downloads/info726-AlignGrid.html)
+* [ABnC Gold Manager](http://www.esoui.com/downloads/info692-ABnCGoldManager.html)
+* [AmiliousGuildTools](http://www.esoui.com/downloads/info155-AmiliousGuildTools.html)
+* [APB - All Public Bosses](http://www.esoui.com/downloads/info686-APB-AllPublicBosses.html)
+* [Banker](http://www.esoui.com/downloads/info362-Banker.html)
+* [BuddyWindow](http://www.esoui.com/downloads/info355-BuddyWindow.html)
+* [CDGShowLoot](http://www.esoui.com/downloads/info212-CDGShowLoot.html)
+* [ChatAlert LAM2 + ESO 3 Patch](http://www.esoui.com/downloads/info618-ChatAlertLAM2ESO3Patch.html)
+* [Fully Customizable MultiQuests Tracker](http://www.esoui.com/downloads/info336-FullyCustomizableMultiQuestsTracker.html)
+* [Guild Character Info](http://www.esoui.com/downloads/info483-GuildCharacterInfo.html)
+* [Inventory Insight - From Ashes](http://www.esoui.com/downloads/info731-InventoryInsight-FromAshes.html)
+* [InventoryMod](http://www.esoui.com/downloads/info165-InventoryMod.html)
+* [ItemSetGuide](http://www.esoui.com/downloads/info658-ItemSetGuide.html)
+* [Joviex's Addon Settings Transfer (for Update 4)](http://www.esoui.com/downloads/info788-JoviexsAddonSettingsTransferforUpdate4.html)
+* [KillSound](http://www.esoui.com/downloads/info700-KillSound.html)
+* [Mer Guild Research Notes](http://www.esoui.com/downloads/info729-MerGuildResearchNotes.html)
+* [Millus Log](http://www.esoui.com/downloads/info708-MillusLog.html)
+* [MyStatusWindow](http://www.esoui.com/downloads/info61-MyStatusWindow.html)
+* [RAETIA InfoHub](http://www.esoui.com/downloads/info417-RAETIAInfoHub.html)
+* [RaidTimer](http://www.esoui.com/downloads/info671-RaidTimer.html)
+* [RavenDT's Chat Logger](http://www.esoui.com/downloads/info463-RavenDTsChatLogger.html)
+* [Rik's Trade Stacker](http://www.esoui.com/downloads/info391-RiksTradeStacker.html)
+* [SmartBags(updated to 1.4.3)](http://www.esoui.com/downloads/info685-SmartBagsupdatedto1.4.3.html)
+
+**r13**
 * [Lore Linker](http://www.esoui.com/downloads/info574-LoreLinker.html)
+* [RMM - Radar Mini Map (Discontinued)](http://www.esoui.com/downloads/info592-RMM-RadarMiniMapDiscontinued.html)
+* [UnifiedChatTabs](http://www.esoui.com/downloads/info487-UnifiedChatTabs.html)
+
+**r10**
+* [Advanced AutoLoot](http://www.esoui.com/downloads/info253-AdvancedAutoLoot.html)
+
+**r9**
+* [Guild Chat](http://www.esoui.com/downloads/info494-GuildChat.html)
+
+**r8**
+* [GearSwap](http://www.esoui.com/downloads/info577-GearSwap.html)
+* [I Remember You](http://www.esoui.com/downloads/info460-IRememberYou.html)
+* [Profiteer](http://www.esoui.com/downloads/info710-Profiteer.html)
+* [WorldMapZoom](http://www.esoui.com/downloads/info542-WorldMapZoom.html)
