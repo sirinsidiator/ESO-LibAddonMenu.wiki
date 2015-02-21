@@ -90,7 +90,6 @@
 * [MobileBank Extended](http://www.esoui.com/downloads/info545-MobileBankExtended.html)
 * [MotD - Message Of The Day](http://www.esoui.com/downloads/info829-MotD-MessageOfTheDay.html)
 * [No, thank you!](http://www.esoui.com/downloads/info865-Nothankyou.html)
-* [NooreTools - Group Inviter](http://www.esoui.com/downloads/info762-NooreTools-GroupInviter.html)
 * [Omni Stats](http://www.esoui.com/downloads/info863-OmniStats.html)
 * [Pawksickles Updated](http://www.esoui.com/downloads/info723-PawksicklesUpdated.html)
 * [pChat](http://www.esoui.com/downloads/info93-pChat.html)
