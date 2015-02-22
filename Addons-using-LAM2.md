@@ -2,7 +2,7 @@
 
 ###Outdated
 
-**r16*
+**r16**
 * [Advanced Autoloot - Update / Fix](http://www.esoui.com/downloads/info831-AdvancedAutoloot-UpdateFix.html)
 * [Advanced Counter](http://www.esoui.com/downloads/info878-AdvancedCounter.html)
 * [AI Research Grid](http://http://www.esoui.com/downloads/info265-AIResearchGrid.html)
