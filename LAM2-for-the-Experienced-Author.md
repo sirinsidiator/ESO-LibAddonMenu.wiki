@@ -1,4 +1,4 @@
-As mentioned in the [“Differences...”](differences) section, LAM2 offers the ability for an author to customize the options display.
+As mentioned in the [“Differences...”](Differences-between-v1.0-and-v2.0) section, LAM2 offers the ability for an author to customize the options display.
 
 1. Use a custom control to create a container for your custom widget object.
 
