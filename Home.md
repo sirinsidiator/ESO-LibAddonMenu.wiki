@@ -1,9 +1,6 @@
 Welcome to the LibAddonMenu-2.0 wiki!
 
+LibAddonMenu-2.0 is a library to aid addon authors in creating a configuration GUI for their addons which is located in the game's Settings menu. It supports the ability to have all of a user's addon options located in the same panel.
 
-[Differences between v1.0 and v2.0](Differences-between-v1.0-and-v2.0)  
-[Gettings started](Gettings-started-with-LAM2)  
-[LAM2 for the Experienced Author](LAM2-for-the-Experienced-Author)  
-[Exposed Methods on LAM2](Exposed-Methods-on-LAM2)  
-[Details on LAM2 data tables](Details-on-LAM2-data-tables)  
-[Addons using LAM2](Addons-using-LAM2)
+If you are new to LAM, you should check out the [Beginner's Guide](Gettings-started-with-LAM2).  
+You can find all sections of the wiki in the sidebar to the right.
