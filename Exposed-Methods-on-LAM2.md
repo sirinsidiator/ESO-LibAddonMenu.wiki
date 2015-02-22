@@ -1,7 +1,9 @@
 ### REGISTER ADDON PANEL
 
 Registers your addon with LibAddonMenu and creates a panel  
-**:RegisterAddonPanel(addonID, panelData)**
+```lua
+:RegisterAddonPanel(addonID, panelData)
+```
 
 Usage:
 
@@ -16,7 +18,9 @@ Returns:
 ###REGISTER OPTION CONTROLS
 
 Registers the options you want shown for your addon. These are stored in a table where each key-value pair is the order of the options in the panel and the data for that control, respectively. See exampleoptions.lua for an example. See controls\<widget>.lua for each widget type  
-**:RegisterOptionControls(addonID, optionsTable)**
+```lua
+:RegisterOptionControls(addonID, optionsTable)
+```
 
 Usage:
 
@@ -26,7 +30,9 @@ Usage:
 ###OPEN TO ADDON PANEL
 
 Opens to a specific addon's option panel.  
-**:OpenToPanel(panel)**
+```lua
+:OpenToPanel(panel)
+```
 
 Usage:
 
@@ -35,7 +41,9 @@ Usage:
 ###REGISTER WIDGET (advanced)
 
 Each widget has its version checked before loading, so we only have the most recent one in memory.  
-**:RegisterWidget(widgetType, widgetVersion)**
+```lua
+:RegisterWidget(widgetType, widgetVersion)
+```
 
 Usage:
 
@@ -45,7 +53,9 @@ Usage:
 ###CREATE CONTROL (advanced)
 
 For manual control creation. You must handle anchoring of these controls, either to a LAM panel or a control of your choosing.  
-**LAMCreateControl[widgetType](parent, widgetData, widgetName)**
+```lua
+LAMCreateControl[widgetType](parent, widgetData, widgetName)
+```
 
 Usage:
 
