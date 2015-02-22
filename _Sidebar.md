@@ -1,4 +1,5 @@
 **General**  
+[Home](home)  
 [Differences between v1.0 and v2.0](Differences-between-v1.0-and-v2.0)  
 [Getting started](Getting-started-with-LAM2)  
 [LAM2 for the Experienced Author](LAM2-for-the-Experienced-Author)  
