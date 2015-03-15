@@ -21,6 +21,7 @@
 * [CompassMaintenance 100011.1](http://www.esoui.com/downloads/info652-CompassMaintenance100011.1.html)
 * [Crafting Stations](http://www.esoui.com/downloads/info668-CraftingStations.html)
 * [Crafting Swit](http://http://www.esoui.com/downloads/info825-CraftingSwit.html)
+* [CyrHUD](http://www.esoui.com/downloads/info559-CyrHUD.html)
 * [Deome's Chat Adverts](http://www.esoui.com/downloads/info867-DeomesChatAdverts.html)
 * [Deome's DataDaedra](http://www.esoui.com/downloads/info599-DeomesDataDaedra.html)
 * [Deome's ddShopkeeper](http://www.esoui.com/downloads/info809-DeomesddShopkeeper.html)
