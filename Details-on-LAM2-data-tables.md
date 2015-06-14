@@ -137,3 +137,21 @@ Creates a collapsible submenu to hold other controls. These controls should have
 * **tooltip** = "string" - (optional) the tooltip to display for the texture
 * **width** = "string" - (optional) "full" or "half" width in the panel
 * **reference** = "string" - (optional) unique global reference to this control
+
+###ICONPICKER
+* **type** = "iconpicker" - the widget type of this control
+* **name** = string - the text to display for the icon picker
+* **tooltip** = string - (optional) the tooltip to display for the texture
+* **choices** = table - a table containing all icon pathes for the icons to display in the icon picker menu
+* **choicesTooltips** = table - (optional) a table containing tooltips for each icon in the choices table
+* **getFunc** = function - the function to call that provides the value (string) of this setting
+* **setFunc** = function - the function that will be called when the value is changed - passes through one returns value (string)
+* **maxColumns** = number - (optional) number of icons in one row
+* **visibleRows** = number - (optional) number of visible rows
+* **iconSize** = number - (optional) size of the icons
+* **width** = "string" - (optional) "full" or "half" width in the panel
+* **beforeShow** = function - (optional) callback that is called before the icon selection menu is shown, gets passed the widget control and iconPicker control, returns preventShow boolean
+* **disabled** = function or boolean - (optional) this control will be disabled if this field evaluates to true (your panel must have registerForRefresh set to true)
+* **warning** = "string" - (optional) will enable a warning icon for this control with this text as its tooltip
+* **default** = "string" - (optional) the default texture path for this setting (your panel must have registerForRefresh set to true to have access to the "Reset To Defaults" button in your panel)
+* **reference** = "string" - (optional) unique global reference to this control
