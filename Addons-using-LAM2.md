@@ -161,7 +161,7 @@
 * [Rainbow Reticle (for Update 6)](http://www.esoui.com/downloads/info600-RainbowReticleforUpdate6.html)
 * [Recharge Counter Classic](http://www.esoui.com/downloads/info1062-RechargeCounterClassic.html)
 * [Recipe Info](http://www.esoui.com/downloads/info1053-RecipeInfo.html)
-* [Recount (Update 6)](http://www.esoui.com/downloads/info875-RecountUpdate6.html
+* [Recount (Update 6)](http://www.esoui.com/downloads/info875-RecountUpdate6.html)
 * [Research Assistant](http://www.esoui.com/downloads/info111-ResearchAssistant.html)
 * [Research Buddy 2](http://www.esoui.com/downloads/info832-ResearchBuddy2.html)
 * [Runes Voice](http://www.esoui.com/downloads/info1004-RunesVoice.html)
