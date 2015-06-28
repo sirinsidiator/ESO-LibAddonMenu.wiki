@@ -33,6 +33,7 @@
 * [Shissu's PvP/Game Booster](http://www.esoui.com/downloads/info882-ShissusPvPGameBooster.html)
 * [SkyShardStatus 100011.1](http://www.esoui.com/downloads/info651-SkyShardStatus100011.1.html)
 * [sidWarTools](http://www.esoui.com/downloads/info1117-sidWarTools.html)
+* [Smarter AutoLoot](http://www.esoui.com/downloads/info1127-SmarterAutoLootS.A.L..html)
 * [TargetMaintenance 100011.1](http://www.esoui.com/downloads/info650-TargetMaintenance100011.1.html)
 * [TraitBuddy](http://www.esoui.com/downloads/info1058-TraitBuddy.html)
 * [Trophy Hunters](http://www.esoui.com/downloads/info1057-TrophyHunters.html)
