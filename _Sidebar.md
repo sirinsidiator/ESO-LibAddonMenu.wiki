@@ -7,6 +7,7 @@
 **Reference**  
 [Exposed Methods on LAM2](Exposed-Methods-on-LAM2)  
 [Details on LAM2 data tables](Details-on-LAM2-data-tables)  
+[LAM2 control widgets](Controls)  
 
 **Resources**  
 [Addons using LAM2](Addons-using-LAM2)
