@@ -1,5 +1,6 @@
 The submenu control offers a way to structure your settings by hiding parts of them in a folding sub panel.  
-Initially it will only show the name and when click it will open and reveal all the controls that have been attached.  
+Initially it will only show the name and when clicked it will open and reveal all the controls that have been attached.  
+While LAM does not prevent you from putting submenus into submenus, nested submenus are not supported yet and it will cause unexpected behavior.  
 
 ![A sample submenu control](images/submenu-control.jpg)  
 
