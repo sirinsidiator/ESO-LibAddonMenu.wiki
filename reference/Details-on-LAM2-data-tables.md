@@ -88,7 +88,8 @@ This control serves as a container for your custom created content. It has dimen
 * **tooltip** = "string" - the text to display in the tooltip
 * **getFunc** = function - the function to call that provides the selected choice ("string") in the dropdown menu
 * **setFunc** = function - the function that will be called when this setting is changed - passes through one returns text ("string")
-* **isMultiline** = boolean - if this should be a multi-line editbox
+* **isMultiline** = boolean - (optional) if this should be a multi-line editbox
+* **isExtraWide** = boolean - (optional) if this editbox should use all available space instead of 1/3 of the overall panel width
 * **width** = "string" - (optional) "full" or "half" width in the panel
 * **disabled** = function or boolean - (optional) this control will be disabled if this field evaluates to true (your panel must have registerForRefresh set to true)
 * **warning** = "string" - (optional) will enable a warning icon for this control with this text as its tooltip
@@ -111,6 +112,7 @@ Displays a header with a divider above the text.
 * **min** = number - the minimum value for the slider
 * **max** = number - the maximum value for the slider
 * **step** = number - (optional) the amount the slider moves by when dragged
+* **decimals** = number - (optional) the amount of decimal values to round input values to
 * **getFunc** = function - the function to call that provides the value (number) of this setting
 * **setFunc** = function - the function that will be called when the value is changed - passes through one returns value (number)
 * **width** = "string" - (optional) "full" or "half" width in the panel
