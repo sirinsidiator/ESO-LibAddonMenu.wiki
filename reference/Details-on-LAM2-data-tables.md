@@ -112,7 +112,7 @@ Displays a header with a divider above the text.
 * **min** = number - the minimum value for the slider
 * **max** = number - the maximum value for the slider
 * **step** = number - (optional) the amount the slider moves by when dragged
-* **decimals** = number - (optional) the amount of decimal values to round input values to
+* **decimals** = number - (optional) the amount of decimals to round input values to
 * **getFunc** = function - the function to call that provides the value (number) of this setting
 * **setFunc** = function - the function that will be called when the value is changed - passes through one returns value (number)
 * **width** = "string" - (optional) "full" or "half" width in the panel
