@@ -1,4 +1,4 @@
-The texture control can be used to add an image to your settings panel.  
+The texture control can be used to add an image to your settings panel. 
 When you create your own images, keep in mind that their size has to be a power of 2 and the file has to exist before you launch the game.
 
 ![A sample texture control](images/texture-control.jpg)  

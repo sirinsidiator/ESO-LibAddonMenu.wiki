@@ -1,4 +1,4 @@
-The header control is used to separate sections of your settings menu.  
+The header control is used to separate sections of your settings menu. 
 It shows text formatted as a header with a divider above.  
 
 ![A sample header control](images/header-control.jpg)  
