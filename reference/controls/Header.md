@@ -1,7 +1,7 @@
 The header control is used to separate sections of your settings menu.  
 It shows text formatted as a header with a divider above.  
 
-![A sample header control](../../images/header-control.jpg)  
+![A sample header control](images/header-control.jpg)  
 
 ##Data Table
 |  property |       type       | optional |                            description                           |

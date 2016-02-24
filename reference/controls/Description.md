@@ -1,6 +1,6 @@
 The description control can be used to add a text block to your settings panel.  
 
-![A sample description control](../../images/description-control.jpg)  
+![A sample description control](images/description-control.jpg)  
 
 ##Data Table
 |  property |       type       | optional |                            description                           |

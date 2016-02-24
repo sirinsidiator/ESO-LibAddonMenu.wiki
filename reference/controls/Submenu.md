@@ -1,7 +1,7 @@
 The submenu control offers a way to structure your settings by hiding parts of them in a folding sub panel.  
 Initially it will only show the name and when click it will open and reveal all the controls that have been attached.  
 
-![A sample submenu control](../../images/submenu-control.jpg)  
+![A sample submenu control](images/submenu-control.jpg)  
 
 ##Data Table
 |  property |       type       | optional |                            description                           |
