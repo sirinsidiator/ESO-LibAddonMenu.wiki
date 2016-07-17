@@ -1,11 +1,14 @@
-###up to date (r20)
+###up to date (r21)
+* [AwesomeGuildStore](http://www.esoui.com/downloads/info695-AwesomeGuildStore.html)
+
+###Outdated
+**r20**
 * [AI Research Grid](http://www.esoui.com/downloads/info265-AIResearchGrid.html)
 * [AUI - Advanced UI](http://www.esoui.com/downloads/info919-AUI-AdvancedUI.html)
 * [Auto Handle Shared Quests](http://www.esoui.com/downloads/info1217-AutoHandleSharedQuests.html)
 * [Auto Run](http://www.esoui.com/downloads/info1310-AutoRun.html)
 * [AutoInvite](http://www.esoui.com/downloads/info248-AutoInvite.html)
 * [AutoSlotSwitch](http://www.esoui.com/downloads/info1285-AutoSlotSwitch.html)
-* [AwesomeGuildStore](http://www.esoui.com/downloads/info695-AwesomeGuildStore.html)
 * [Azurah - Interface Enhanced](http://www.esoui.com/downloads/info602-Azurah-InterfaceEnhanced.html)
 * [Bank Manager Revived](http://www.esoui.com/downloads/info753-BankManagerRevived.html)
 * [Bloop Away - Crafting Helper](http://www.esoui.com/downloads/info1329-BloopAway-CraftingHelper.html)
@@ -120,7 +123,6 @@
 * [Votan's Fisherman](http://www.esoui.com/downloads/info918-VotansFisherman.html)
 * [Votan's Improved Locations](http://www.esoui.com/downloads/info1096-VotansImprovedLocations.html)
 
-###Outdated
 **r19**
 * [AlignGrid (updated)](http://www.esoui.com/downloads/info1292-AlignGridupdated.html)
 * [BuffTimers](http://www.esoui.com/downloads/info1278-BuffTimers.html)
