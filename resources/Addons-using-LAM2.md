@@ -1,4 +1,5 @@
 ###up to date (r21)
+* [AutoInvite](http://www.esoui.com/downloads/info248-AutoInvite.html)
 * [AwesomeGuildStore](http://www.esoui.com/downloads/info695-AwesomeGuildStore.html)
 * [Circonians FilterIt](http://www.esoui.com/downloads/info871-CirconiansFilterIt.html)
 * [Craft Bag Extended](http://www.esoui.com/downloads/info1419-CraftBagExtended.html)
@@ -12,6 +13,8 @@
 * [FCO Ultimate Sound](http://www.esoui.com/downloads/info979-FCOUltimateSound.html)
 * [MailBuddy](http://www.esoui.com/downloads/info866-MailBuddy.html)
 * [NoAccidentalStealing](http://www.esoui.com/downloads/info943-NoAccidentalStealing.html)
+* [Pimp my Ride - Mounts, Costumes, Vanity pets, Mementos, Assistants & Randomizer](http://www.esoui.com/downloads/info1140-PimpmyRide-MountsCostumesVanitypetsMementosAssistantsRandomizer.html)
+* [Votan's Fisherman](http://www.esoui.com/downloads/info918-VotansFisherman.html)
 
 ###Outdated
 **r20**
@@ -19,7 +22,6 @@
 * [AUI - Advanced UI](http://www.esoui.com/downloads/info919-AUI-AdvancedUI.html)
 * [Auto Handle Shared Quests](http://www.esoui.com/downloads/info1217-AutoHandleSharedQuests.html)
 * [Auto Run](http://www.esoui.com/downloads/info1310-AutoRun.html)
-* [AutoInvite](http://www.esoui.com/downloads/info248-AutoInvite.html)
 * [AutoSlotSwitch](http://www.esoui.com/downloads/info1285-AutoSlotSwitch.html)
 * [Azurah - Interface Enhanced](http://www.esoui.com/downloads/info602-Azurah-InterfaceEnhanced.html)
 * [Bank Manager Revived](http://www.esoui.com/downloads/info753-BankManagerRevived.html)
@@ -80,7 +82,6 @@
 * [Omni Stats](http://www.esoui.com/downloads/info863-OmniStats.html)
 * [Panel setting for Do I Keep It For Alts?](http://www.esoui.com/downloads/info1090-PanelsettingforDoIKeepItForAlts.html)
 * [pChat](http://www.esoui.com/downloads/info93-pChat.html)
-* [Pimp my Ride - Mounts, Costumes, Vanity pets, Mementos, Assistants & Randomizer](http://www.esoui.com/downloads/info1140-PimpmyRide-MountsCostumesVanitypetsMementosAssistantsRandomizer.html)
 * [PinKiller](http://www.esoui.com/downloads/info190-PinKiller.html)
 * [pNames](http://www.esoui.com/downloads/info243-pNames.html)
 * [Poison Master](http://www.esoui.com/downloads/info1392-PoisonMaster.html)
@@ -112,6 +113,7 @@
 * [Sorcerer Helper](http://www.esoui.com/downloads/info853-SorcererHelper.html)
 * [Srendarr - Aura, Buff & Debuff Tracker](http://www.esoui.com/downloads/info655-Srendarr-AuraBuffDebuffTracker.html)
 * [Stock Up](http://www.esoui.com/downloads/info705-StockUp.html)
+* [TTMP: The Tamriel Mapping Project](http://www.esoui.com/downloads/info1427-TTMPTheTamrielMappingProject.html)
 * [Taos AP Session](http://www.esoui.com/downloads/info833-TaosAPSession.html)
 * [TargetMaintenance 100015.1](http://www.esoui.com/downloads/info650-TargetMaintenance100015.1.html)
 * [The Rolling TelVar Stones](http://www.esoui.com/downloads/info1186-TheRollingTelVarStones.html)
@@ -123,7 +125,6 @@
 * [Vampire's Woe](http://www.esoui.com/downloads/info1375-VampiresWoe.html)
 * [Vendors 100015.1](http://www.esoui.com/downloads/info649-Vendors100015.1.html)
 * [Votan's Fish Fillet](http://www.esoui.com/downloads/info958-VotansFishFillet.html)
-* [Votan's Fisherman](http://www.esoui.com/downloads/info918-VotansFisherman.html)
 * [Votan's Improved Locations](http://www.esoui.com/downloads/info1096-VotansImprovedLocations.html)
 
 **r19**
