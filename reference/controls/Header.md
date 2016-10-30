@@ -4,12 +4,12 @@ It shows text formatted as a header with a divider above.
 ![A sample header control](images/header-control.jpg)  
 
 ##Data Table
-|  property |       type       | optional |                            description                           |
-|:----------|:-----------------|:---------|:-----------------------------------------------------------------|
-| type      | string           | no       | The widget type of this control                                  |
-| name      | string           | no       | The text to display for the header                               |
-| width     | string           | yes      | "full" or "half" width in the panel                              |
-| reference | string           | yes      | A unique global reference to the control                         |
+|  property |       type               | required |                            description                           |
+|:----------|:-------------------------|:---------|:-----------------------------------------------------------------|
+| type      | string                   | yes      | The widget type of this control ("header")                       |
+| name      | number, string, function | yes      | The text to display for the header                               |
+| width     | string                   | no       | "full" or "half" width in the panel                              |
+| reference | string                   | no       | A unique global reference to the control                         |
 
 ##Exposed Methods
 ###control:UpdateValue()

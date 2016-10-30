@@ -1,10 +1,11 @@
-LibAddonMenu-2.0 offers many different control types that can be used to create your own settings menu.  
+LibAddonMenu-2.0 offers many different control types that can be used to create your own settings menu. [Some properties](CommonProperties) are shared between multiple control types, but each control may also have special properties that are unique to its type.
 
 ###Structuring  
 [Submenu](Submenu)  - A folding submenu which can contain other controls.  
 [Header](Header)  - A header label  
 [Description](Description)  - A text block  
 [Texture](Texture)  - An image  
+[Divider](Divider)  - A horizontal line  
 
 ###Input
 [Checkbox](Checkbox) - basic on/off switch  

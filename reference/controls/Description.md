@@ -3,13 +3,13 @@ The description control can be used to add a text block to your settings panel.
 ![A sample description control](images/description-control.jpg)  
 
 ##Data Table
-|  property |       type       | optional |                            description                           |
-|:----------|:-----------------|:---------|:-----------------------------------------------------------------|
-| type      | string           | no       | The widget type of this control                                  |
-| text      | string           | no       | The description text to display                                  |
-| title     | string           | yes      | A title for the description block                                |
-| width     | string           | yes      | "full" or "half" width in the panel                              |
-| reference | string           | yes      | A unique global reference to the control                         |
+|  property |       type               | required |                            description                           |
+|:----------|:-------------------------|:---------|:-----------------------------------------------------------------|
+| type      | string                   | yes      | The widget type of this control ("description")                  |
+| text      | number, string, function | yes      | The description text to display                                  |
+| title     | number, string, function | no       | A title for the description block                                |
+| width     | string                   | no       | "full" or "half" width in the panel                              |
+| reference | string                   | no       | A unique global reference to the control                         |
 
 ##Exposed Methods
 ###control:UpdateValue()

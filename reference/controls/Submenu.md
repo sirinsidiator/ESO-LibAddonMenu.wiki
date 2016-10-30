@@ -1,17 +1,17 @@
 The submenu control offers a way to structure your settings by hiding parts of them in a folding sub panel. 
 Initially it will only show the name and when clicked it will open and reveal all the controls that have been attached. 
-While LAM does not prevent you from putting submenus into submenus, nested submenus are not supported yet and it will cause unexpected behavior.  
+Starting with LAMr22 you can also use nested submenus.
 
 ![A sample submenu control](images/submenu-control.jpg)  
 
 ##Data Table
-|  property |       type       | optional |                            description                           |
-|:----------|:-----------------|:---------|:-----------------------------------------------------------------|
-| type      | string           | no       | The widget type of this control                                  |
-| name      | string           | no       | The text to display for the submenu                              |
-| controls  | table            | no       | This table contains all controls that are located in the submenu |
-| tooltip   | string, function | yes      | The tooltip to display for the submenu                           |
-| reference | string           | yes      | A unique global reference to the control                         |
+|  property |       type               | required |                            description                           |
+|:----------|:-------------------------|:---------|:-----------------------------------------------------------------|
+| type      | string                   | yes      | The widget type of this control ("submenu")                      |
+| name      | number, string, function | yes      | The text to display for the submenu                              |
+| controls  | table                    | yes      | This table contains all controls that are located in the submenu |
+| tooltip   | number, string, function | no       | The tooltip to display for the submenu                           |
+| reference | string                   | no       | A unique global reference to the control                         |
 
 ##Exposed Methods
 ###control:UpdateValue()
