@@ -64,7 +64,7 @@ Accepted values: Any string, string id accepted by GetString or function returni
 Used by: [Checkbox](Checkbox), [Slider](Slider), [Editbox](Editbox), [Dropdown](Dropdown), [Icon Picker](Icon-Picker), [Color Picker](Color-Picker), [Button](Button)
 
 ##requiresReload
-Appends additional text to the warning text, telling a user that a reload is required when the value changes. In addition it shows a button "Reload UI" at the bottom right of the panel once a change is pending. In case the user uses the reload button in the panel, the previously opened panel will show up again once the UI has finished reloading. Otherwise a will show up once he leaves the addon settings menu, telling him to either reload now or discard the changes that would require the reload.  
+Appends additional text to the warning text, telling a user that a reload is required when the value changes. In addition it shows a button "Reload UI" at the bottom right of the panel once a change is pending. In case the user uses the reload button in the panel, the previously opened panel will show up again once the UI has finished reloading. Otherwise a will show up once he leaves the addon settings menu, telling him to either reload now or discard the changes that would require the reload. In order for this feature to work, the parent panel needs to have its registerForRefresh flag set to true.  
 Required: no  
 Type: boolean
 Accepted values: true and false  
