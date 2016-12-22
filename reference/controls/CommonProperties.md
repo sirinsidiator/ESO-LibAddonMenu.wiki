@@ -66,13 +66,13 @@ Shows a warning icon left of the input element and when the mouse enters this ic
 ##requiresReload
 Appends additional text to the warning text, telling a user that a reload is required when the value changes. In addition it shows a button "Reload UI" at the bottom right of the panel once a change is pending. In case the user uses the reload button in the panel, the previously opened panel will show up again once the UI has finished reloading. Otherwise a will show up once he leaves the addon settings menu, telling him to either reload now or discard the changes that would require the reload. In order for this feature to work, the parent panel needs to have its registerForRefresh flag set to true.  
 **Required:** no  
-**Type:** boolean
+**Type:** boolean  
 **Accepted values:** true and false  
 **Used by:** [Checkbox](Checkbox), [Slider](Slider), [Editbox](Editbox), [Dropdown](Dropdown), [Icon Picker](Icon-Picker), [Color Picker](Color-Picker)
 
 ##default
 Contains the default value for the control which is used when the panel is reset to its defaults. For this to have any effect, the registerForDefaults flag has to be set on the parent panel.  
 **Required:** no  
-**Type:** varying
-**Accepted values:** Generally any value that can be passed to setFunc, but details may vary for some controls 
+**Type:** varying  
+**Accepted values:** Generally any value that can be passed to setFunc, but details may vary for some controls  
 **Used by:** [Checkbox](Checkbox), [Slider](Slider), [Editbox](Editbox), [Dropdown](Dropdown), [Icon Picker](Icon-Picker), [Color Picker](Color-Picker)
