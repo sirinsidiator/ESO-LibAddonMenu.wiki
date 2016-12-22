@@ -11,6 +11,7 @@
 * [MailBuddy](http://www.esoui.com/downloads/info866-MailBuddy.html)
 * [Raffle Gold](http://www.esoui.com/downloads/info1290-RaffleGold.html)
 * [Raffle Unlimited](http://www.esoui.com/downloads/info1301-RaffleUnlimited.html)
+* [Thief's Knapsack Extended](http://www.esoui.com/downloads/info1535-ThiefsKnapsackExtended.html)
 
 ###Outdated
 **r22**
