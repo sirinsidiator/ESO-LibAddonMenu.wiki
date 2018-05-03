@@ -1,4 +1,4 @@
-###up to date (r23)
+### up to date (r23)
 * [AlignGrid (Update)](http://www.esoui.com/downloads/info1292-AlignGridUpdate.html)
 * [Auto Recharge](http://www.esoui.com/downloads/info1091-AutoRecharge.html)
 * [AwesomeGuildStore](http://www.esoui.com/downloads/info695-AwesomeGuildStore.html)
@@ -57,7 +57,7 @@
 * [Votan's Improved Quests](http://www.esoui.com/downloads/info1523-VotansImprovedQuests.html)
 * [WPamA (What Pledges at my Alts)](http://www.esoui.com/downloads/info1190-WPamAWhatPledgesatmyAlts.html)
 
-###Outdated
+### Outdated
 **r22**
 * [AI Research Grid](http://www.esoui.com/downloads/info265-AIResearchGrid.html)
 * [Advanced Nameplates](http://www.esoui.com/downloads/info1516-AdvancedNameplates.html)

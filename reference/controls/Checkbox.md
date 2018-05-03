@@ -3,7 +3,7 @@ It shows a label followed by an On/Off button.
 
 ![A sample checkbox control](images/checkbox-control.jpg)  
 
-##Data Table
+## Data Table
 |  property      |       type               | default | required |                            description                                              |
 |:---------------|:-------------------------|:--------|:---------|:------------------------------------------------------------------------------------|
 | type           | string                   | -       | yes      | The widget type of this control ("checkbox")                                        |
@@ -18,21 +18,21 @@ It shows a label followed by an On/Off button.
 | width          | string                   | "full"  | no       | "full" or "half" width in the panel                                                 |
 | reference      | string                   | nil     | no       | A unique global reference to the control                                            |
 
-##Exposed Methods
-###control:UpdateValue([*boolean* forceDefault[, *boolean* value]])
+## Exposed Methods
+### control:UpdateValue([*boolean* forceDefault[, *boolean* value]])
 This method updates the state of the checkbox with the value returned by getFunc if no arguments are passed.
 If forceDefaults is true, it will set the checkbox to the value in the default property.
 If forceDefaults is false and value is not nil, it will set the checkbox to the passed value
 
-###control:UpdateDisabled()
+### control:UpdateDisabled()
 Only is exposed when the disabled property is not nil.
 This method updates the disabled state of the checkbox based on the resolved value of the disabled property.
 
-###control:UpdateWarning()
+### control:UpdateWarning()
 Only is exposed when the warning property or the requiresReload property is set.
 This method updates the warning of the checkbox based on the resolved value of the warning and requiresReload property.
 
-##Examples
+## Examples
 ```lua
 LAM:RegisterOptionControls(panelName, {
 	{

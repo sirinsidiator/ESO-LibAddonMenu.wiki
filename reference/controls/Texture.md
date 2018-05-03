@@ -3,7 +3,7 @@ When you create your own images, keep in mind that their size has to be a power 
 
 ![A sample texture control](images/texture-control.jpg)  
 
-##Data Table
+## Data Table
 |  property   |       type               | required |                            description                                        |
 |:------------|:-------------------------|:---------|:------------------------------------------------------------------------------|
 | type        | string                   | yes      | The widget type of this control ("texture")                                   |
@@ -14,7 +14,7 @@ When you create your own images, keep in mind that their size has to be a power 
 | width       | string                   | no       | "full" or "half" width in the panel                                           |
 | reference   | string                   | no       | A unique global reference to the control                                      |
 
-##Exposed Methods
+## Exposed Methods
 _- none -_
 
 ##Examples

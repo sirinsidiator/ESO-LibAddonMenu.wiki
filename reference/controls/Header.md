@@ -3,7 +3,7 @@ It shows text formatted as a header with a divider above.
 
 ![A sample header control](images/header-control.jpg)  
 
-##Data Table
+## Data Table
 |  property |       type               | required |                            description                           |
 |:----------|:-------------------------|:---------|:-----------------------------------------------------------------|
 | type      | string                   | yes      | The widget type of this control ("header")                       |
@@ -11,11 +11,11 @@ It shows text formatted as a header with a divider above.
 | width     | string                   | no       | "full" or "half" width in the panel                              |
 | reference | string                   | no       | A unique global reference to the control                         |
 
-##Exposed Methods
-###control:UpdateValue()
+## Exposed Methods
+### control:UpdateValue()
 This method updates the name of the header with changes in its data table.
 
-##Examples
+## Examples
 ```lua
 LAM:RegisterOptionControls(panelName, {
 	{

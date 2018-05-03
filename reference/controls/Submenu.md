@@ -4,7 +4,7 @@ Starting with LAMr22 you can also use nested submenus.
 
 ![A sample submenu control](images/submenu-control.jpg)  
 
-##Data Table
+## Data Table
 |  property |       type               | required |                            description                           |
 |:----------|:-------------------------|:---------|:-----------------------------------------------------------------|
 | type      | string                   | yes      | The widget type of this control ("submenu")                      |
@@ -13,11 +13,11 @@ Starting with LAMr22 you can also use nested submenus.
 | tooltip   | number, string, function | no       | The tooltip to display for the submenu                           |
 | reference | string                   | no       | A unique global reference to the control                         |
 
-##Exposed Methods
-###control:UpdateValue()
+## Exposed Methods
+### control:UpdateValue()
 This method updates the name and tooltip of the submenu with changes to the data table.
 
-##Examples
+## Examples
 ```lua
 LAM:RegisterOptionControls(panelName, {
 	{

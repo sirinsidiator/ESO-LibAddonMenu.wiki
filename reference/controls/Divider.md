@@ -2,7 +2,7 @@ The divider control is used to separate sections of your settings menu. For that
 
 ![A sample Divider control](images/divider-control.jpg)  
 
-##Data Table
+## Data Table
 |  property |       type               | default  | required |                            description                           |
 |:----------|:-------------------------|:---------|:---------|:-----------------------------------------------------------------|
 | type      | string                   | -        | yes      | The widget type of this control ("divider")                      |
@@ -11,10 +11,10 @@ The divider control is used to separate sections of your settings menu. For that
 | width     | string                   | "full"   | no       | "full" or "half" width in the panel                              |
 | reference | string                   | -        | no       | A unique global reference to the control                         |
 
-##Exposed Methods
-- none -
+## Exposed Methods
+_- none -_
 
-##Examples
+## Examples
 ```lua
 LAM:RegisterOptionControls(panelName, {
 	{

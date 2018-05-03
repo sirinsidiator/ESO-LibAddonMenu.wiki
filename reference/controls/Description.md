@@ -2,7 +2,7 @@ The description control can be used to add a text block to your settings panel.
 
 ![A sample description control](images/description-control.jpg)  
 
-##Data Table
+## Data Table
 |  property |       type               | required |                            description                           |
 |:----------|:-------------------------|:---------|:-----------------------------------------------------------------|
 | type      | string                   | yes      | The widget type of this control ("description")                  |
@@ -11,11 +11,11 @@ The description control can be used to add a text block to your settings panel.
 | width     | string                   | no       | "full" or "half" width in the panel                              |
 | reference | string                   | no       | A unique global reference to the control                         |
 
-##Exposed Methods
-###control:UpdateValue()
+## Exposed Methods
+### control:UpdateValue()
 This method updates the title and text of the description with changes to the data table.
 
-##Examples
+## Examples
 ```lua
 LAM:RegisterOptionControls(panelName, {
 	{

@@ -1,6 +1,6 @@
 Below you will find each control type provided by LibAddonMenu-2.0 and the detailed docs for each field in their data tables. This is an expansion of what may be found at the top of each control's Lua file.
 
-###PANEL
+### PANEL
 
 * **type** = "panel" - the widget type of this control
 * **name** = "string" - the name of your addon; displayed in the right-hand menu - do not add color-codes to your string, or your addon will not be alphabetized
@@ -12,7 +12,7 @@ Below you will find each control type provided by LibAddonMenu-2.0 and the detai
 * **registerForDefaults** = boolean - (optional) enables the "Reset To Defaults" button to set all options controls back to default values
 * **resetFunc** = function - (optional) if registerForDefaults is true, this custom function will run after settings are reset to defaults
 
-###BUTTON
+### BUTTON
 
 * **type** = "button" - the widget type of this control
 * **name** = "string" - the text to display on your button
@@ -24,7 +24,7 @@ Below you will find each control type provided by LibAddonMenu-2.0 and the detai
 * **warning** = "string" - (optional) will enable a warning icon for this control with this text as its tooltip
 * **reference** = "string" - (optional) unique global reference to this control
 
-###CHECKBOX
+### CHECKBOX
 
 * **type** = "checkbox" - the widget type of this control
 * **name** = "string" - the text to display for this setting
@@ -37,7 +37,7 @@ Below you will find each control type provided by LibAddonMenu-2.0 and the detai
 * **default** = boolean - (optional) the default value for this setting (your panel must have registerForRefresh set to true to have access to the "Reset To Defaults" button in your panel)
 * **reference** = "string" - (optional) unique global reference to this control
 
-###COLORPICKER
+### COLORPICKER
 
 * **type** = "colorpicker" - the widget type of this control
 * **name** = "string" - the text to display for this setting
@@ -50,7 +50,7 @@ Below you will find each control type provided by LibAddonMenu-2.0 and the detai
 * **default** = table - (optional) the default values for this setting, stored in a table with r, g, b[, a] as its keys (your panel must have registerForRefresh set to true to have access to the "Reset To Defaults" button in your panel)
 * **reference** = "string" - (optional) unique global reference to this control
 
-###CUSTOM
+### CUSTOM
 This control serves as a container for your custom created content. It has dimension constraints set on it which allow it to have a max height of 100.
 
 * **type** = "custom" - the widget type of this control
@@ -58,7 +58,7 @@ This control serves as a container for your custom created content. It has dimen
 * **refreshFunc** = function - (optional) function to call when panel/controls refresh
 * **width** = "string" - (optional) "full" or "half" width in the panel
 
-###DESCRIPTION
+### DESCRIPTION
 
 * **type** = "description" - the widget type of this control
 * **title** = "string" - (optional) any title to give your description
@@ -66,7 +66,7 @@ This control serves as a container for your custom created content. It has dimen
 * **width** = "string" - (optional) "full" or "half" width in the panel
 * **reference** = "string" - (optional) unique global reference to this control
 
-###DROPDOWN
+### DROPDOWN
 
 * **type** = "dropdown" - the widget type of this control
 * **name** = "string" - the text to display for this setting
@@ -81,7 +81,7 @@ This control serves as a container for your custom created content. It has dimen
 * **default** = "string" - (optional) the default value for this setting (your panel must have registerForRefresh set to true to have access to the "Reset To Defaults" button in your panel)
 * **reference** = "string" - (optional) unique global reference to this control
 
-###EDITBOX
+### EDITBOX
 
 * **type** = "editbox" - the widget type of this control
 * **name** = "string" - the text to display for this setting
@@ -96,7 +96,7 @@ This control serves as a container for your custom created content. It has dimen
 * **default** = "string" - (optional) the default text for this setting (your panel must have registerForRefresh set to true to have access to the "Reset To Defaults" button in your panel)
 * **reference** = "string" - (optional) unique global reference to this control
 
-###HEADER
+### HEADER
 Displays a header with a divider above the text.
 
 * **type** = "header" - the widget type of this control
@@ -104,7 +104,7 @@ Displays a header with a divider above the text.
 * **width** = "string" - (optional) "full" or "half" width in the panel
 * **reference** = "string" - (optional) unique global reference to this control
 
-###SLIDER
+### SLIDER
 
 * **type** = "slider" - the widget type of this control
 * **name** = "string" - the text to display for this setting
@@ -121,7 +121,7 @@ Displays a header with a divider above the text.
 * **default** = number - (optional) the default value for this setting (your panel must have registerForRefresh set to true to have access to the "Reset To Defaults" button in your panel)
 * **reference** = "string" - (optional) unique global reference to this control
 
-###SUBMENU
+### SUBMENU
 Creates a collapsible submenu to hold other controls. These controls should have their data tables stored in the submenu's "controls" field, rather in the main group with the controls in the main display. Indexing of the controls table can begin at 1. This is the only control that cannot have its width changed.
 
 * **type** = "submenu" - the widget type of this control
@@ -130,7 +130,7 @@ Creates a collapsible submenu to hold other controls. These controls should have
 * **controls** = table - (optional) if registering your options with LAM (having it do the creation and anchoring), this table will contain all controls you wish to display in the submenu
 * **reference** = "string" - (optional) unique global reference to this control
 
-###TEXTURE
+### TEXTURE
 
 * **type** = "texture" - the widget type of this control
 * **image** = "string" - the file path to the texture
@@ -140,7 +140,7 @@ Creates a collapsible submenu to hold other controls. These controls should have
 * **width** = "string" - (optional) "full" or "half" width in the panel
 * **reference** = "string" - (optional) unique global reference to this control
 
-###ICONPICKER
+### ICONPICKER
 * **type** = "iconpicker" - the widget type of this control
 * **name** = string - the text to display for the icon picker
 * **tooltip** = string - (optional) the tooltip to display for the texture

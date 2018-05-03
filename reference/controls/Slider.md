@@ -5,7 +5,7 @@ Values can also be entered via the input field below the slider.
 
 ![A sample slider control](images/slider-control.jpg)  
 
-##Data Table
+## Data Table
 |  property      |       type               | default | required |                            description                                                  |
 |:---------------|:-------------------------|:--------|:---------|:----------------------------------------------------------------------------------------|
 | type           | string                   | -       | yes      | The widget type of this control ("slider")                                              |
@@ -28,21 +28,21 @@ Values can also be entered via the input field below the slider.
 | inputLocation* | string                   | "below" | no       | "below" or "right". Determines where the input field is shown.                          |
 *This should not be used within the addon menu to ensure a consistent user experience and is for custom sliders outside of the addon menu only.
 
-##Exposed Methods
-###control:UpdateValue([*boolean* forceDefault[, *number* value]])
+## Exposed Methods
+### control:UpdateValue([*boolean* forceDefault[, *number* value]])
 This method updates the state of the slider with the value returned by getFunc if no arguments are passed.
 If forceDefaults is true, it will set the slider to the value in the default property.
 If forceDefaults is false and value is not nil, it will set the slider to the passed value
 
-###control:UpdateDisabled()
+### control:UpdateDisabled()
 Only is exposed when the disabled property is not nil.
 This method updates the disabled state of the slider based on the resolved value of the disabled property.
 
-###control:UpdateWarning()
+### control:UpdateWarning()
 Only is exposed when the warning property or the requiresReload property is set.
 This method updates the warning of the slider based on the resolved value of the warning and requiresReload property.
 
-##Examples
+## Examples
 ```lua
 LAM:RegisterOptionControls(panelName, {
 	{

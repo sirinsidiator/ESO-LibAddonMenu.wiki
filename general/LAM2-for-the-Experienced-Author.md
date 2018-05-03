@@ -13,7 +13,7 @@ If you allow LAM to handle the creation of your controls and would like to know 
 
 
 
-###Notes:
+### Notes:
 
 * Don’t colorize your addon name in your panel’s “name” field. This messes up alphabetizing. Use the displayName field for any color or texture codes.
 * When converting from LAM1 to LAM2, don’t forget that checkboxes pass through the value now - you should use this so that your saved variables don’t get out of sync with the display.
