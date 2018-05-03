@@ -17,7 +17,7 @@ When you create your own images, keep in mind that their size has to be a power 
 ## Exposed Methods
 _- none -_
 
-##Examples
+## Examples
 ```lua
 LAM:RegisterOptionControls(panelName, {
 	{

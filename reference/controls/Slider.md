@@ -26,6 +26,7 @@ Values can also be entered via the input field below the slider.
 | reference      | string                   | nil     | no       | A unique global reference to the control                                                |
 | autoSelect*    | boolean                  | false   | no       | When set to true, everything in the input field will be selected when it gains focus    |
 | inputLocation* | string                   | "below" | no       | "below" or "right". Determines where the input field is shown.                          |
+
 *This should not be used within the addon menu to ensure a consistent user experience and is for custom sliders outside of the addon menu only.
 
 ## Exposed Methods
