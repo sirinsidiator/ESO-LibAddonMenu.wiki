@@ -24,6 +24,7 @@ libs\LibAddonMenu-2.0\controls\submenu.lua
 libs\LibAddonMenu-2.0\controls\button.lua
 libs\LibAddonMenu-2.0\controls\checkbox.lua
 libs\LibAddonMenu-2.0\controls\colorpicker.lua
+libs\LibAddonMenu-2.0\controls\iconpicker.lua
 libs\LibAddonMenu-2.0\controls\custom.lua
 libs\LibAddonMenu-2.0\controls\description.lua
 libs\LibAddonMenu-2.0\controls\dropdown.lua
@@ -31,6 +32,7 @@ libs\LibAddonMenu-2.0\controls\editbox.lua
 libs\LibAddonMenu-2.0\controls\header.lua
 libs\LibAddonMenu-2.0\controls\slider.lua
 libs\LibAddonMenu-2.0\controls\texture.lua
+libs\LibAddonMenu-2.0\controls\divider.lua
 ```
 (Don't forget to also embed LibStub and have it listed to load prior to LibAddonMenu!)
 
