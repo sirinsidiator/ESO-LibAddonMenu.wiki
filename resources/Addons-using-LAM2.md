@@ -39,6 +39,7 @@
 * [Miat's CC Tracker](http://www.esoui.com/downloads/info1395-MiatsCCTracker.html)
 * [Miat's PVP Alerts](http://www.esoui.com/downloads/info1545-MiatsPVPAlerts.html)
 * [PersonalAssistant](http://www.esoui.com/downloads/info381-PersonalAssistant.html)
+* [Piece of Candy](http://www.esoui.com/downloads/info1896-PieceofCandy.html)
 * [PvP Journal](http://www.esoui.com/downloads/info1527-PvPJournal.html)
 * [Raffle Gold](http://www.esoui.com/downloads/info1290-RaffleGold.html)
 * [Raffle Unlimited](http://www.esoui.com/downloads/info1301-RaffleUnlimited.html)
