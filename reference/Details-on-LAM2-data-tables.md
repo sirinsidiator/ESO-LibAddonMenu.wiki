@@ -80,6 +80,7 @@ This control serves as a container for your custom created content. It has dimen
 * **warning** = "string" - (optional) will enable a warning icon for this control with this text as its tooltip
 * **default** = "string" - (optional) the default value for this setting (your panel must have registerForRefresh set to true to have access to the "Reset To Defaults" button in your panel)
 * **reference** = "string" - (optional) unique global reference to this control
+* **scrollable** = boolean - (optional) widget is shorter and has a scrollbar
 
 ### EDITBOX
 
