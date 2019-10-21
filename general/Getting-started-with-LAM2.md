@@ -10,7 +10,7 @@ If you don't care about which version of LAM is used, you can simply add it to y
 
 Optionally you can also require a specific minimum version of LAM, in case you rely on some features that are not available in earlier versions:
 ```
-## DependsOn: LibAddonMenu-2.0
+## DependsOn: LibAddonMenu-2.0>=30
 ```
 
 In your code you can then access the library via the global variable "LibAddonMenu2" and start creating your settings panel and controls:
