@@ -1,48 +1,22 @@
 ## A Beginner’s Guide
 
 ### Include LAM2 into your addon
-You may either embed the library and LibStub in your addon and load the files from your addon manifest, or have the library installed like any other normal addon.
+Since the release of Summerset, the game itself provides library management capabilities and it is no longer recommended to embed LibStub into your addon. Instead it should simply be specified as a dependency and accessed via the new LibAddonMenu2 global variable and users should install and update it separately.
 
-If your addon embeds the library, you may place this line in your manifest file, just in case the user also has a standalone version installed.
-```
-## OptionalDependsOn: LibAddonMenu-2.0
-```
-
-If you are depending on the library being installed separately and are not embedding it, then you must include this line in your text file.
+If you don't care about which version of LAM is used, you can simply add it to your addon manifest like this:
 ```
 ## DependsOn: LibAddonMenu-2.0
 ```
 
-Either way you choose, LibStub will ensure that only one copy of the library (the newest revision) is loaded into memory.
-
-When embedding the libary, remove the internal LibAddonMenu-2.0 folder from the main library download.  I usually place my libraries in a sub-folder called "libs", but you may put them wherever you like in your addon directory.  This is how I would then list the files in my manifest.  (LAM2's widget controls are broken out into their own files to keep their code clean - this is why there is so many.  Good thing you only have to copy-paste this once!)
-
+Optionally you can also require a specific minimum version of LAM, in case you rely on some features that are not available in earlier versions:
 ```
-libs\LibAddonMenu-2.0\LibAddonMenu-2.0.lua
-libs\LibAddonMenu-2.0\controls\panel.lua
-libs\LibAddonMenu-2.0\controls\submenu.lua
-libs\LibAddonMenu-2.0\controls\button.lua
-libs\LibAddonMenu-2.0\controls\checkbox.lua
-libs\LibAddonMenu-2.0\controls\colorpicker.lua
-libs\LibAddonMenu-2.0\controls\iconpicker.lua
-libs\LibAddonMenu-2.0\controls\custom.lua
-libs\LibAddonMenu-2.0\controls\description.lua
-libs\LibAddonMenu-2.0\controls\dropdown.lua
-libs\LibAddonMenu-2.0\controls\editbox.lua
-libs\LibAddonMenu-2.0\controls\header.lua
-libs\LibAddonMenu-2.0\controls\slider.lua
-libs\LibAddonMenu-2.0\controls\texture.lua
-libs\LibAddonMenu-2.0\controls\divider.lua
+## DependsOn: LibAddonMenu-2.0
 ```
-(Don't forget to also embed LibStub and have it listed to load prior to LibAddonMenu!)
 
-
-### Getting the library from LibStub
+In your code you can then access the library via the global variable "LibAddonMenu2" and start creating your settings panel and controls:
 ```lua
-local LAM = LibStub:GetLibrary("LibAddonMenu-2.0")
---OR--
-local LAM = LibStub("LibAddonMenu-2.0")
---returns a reference to the library table
+local LAM = LibAddonMenu2
+--holds a reference to the library table
 ```
 
 ### Creating your own settings dialog
@@ -58,10 +32,10 @@ Example using only the required fields:
     }
 ```
 
-Then register your addon with LAM2 along with this table. The first arg passed to the function is a unique reference to your addon panel - this will be used as the panel’s global name, so be specific. (As always, grab the copy of the library through LibStub first.)
+Then register your addon with LAM2 along with this table. The first arg passed to the function is a unique reference to your addon panel - this will be used as the panel’s global name, so be specific.
 
 ```lua
-    local LAM2 = LibStub("LibAddonMenu-2.0")
+    local LAM = LibAddonMenu2
     LAM2:RegisterAddonPanel("MyAddonOptions", panelData)
 ```
 
