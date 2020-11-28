@@ -16,6 +16,7 @@ Values can also be entered via the input field below the slider.
 | max            | number                   | -       | yes      | The maximum range for the slider                                                        |
 | step           | number                   | 1       | no       | The step size of the input. Input values will be forced to the closest acceptable value |
 | clampInput     | boolean                  | true    | no       | Wether or not the input field should accept values outside of the set range             |
+| clampFunction  | function                 | -       | no       | `function(value, min, max) return math.max(math.min(value, max), min) end,` function that is called to clamp the value. |
 | decimals       | number                   | nil     | no       | When set to a positive integer, the input will be rounded to that many decimals         |
 | default        | number, function         | nil     | no       | Default value of the slider which is used to reset the panel to its defaults            |
 | warning        | number, string, function | nil     | no       | Shows a warning icon beside the slider which has a tooltip with some warning text       |
@@ -24,6 +25,8 @@ Values can also be entered via the input field below the slider.
 | disabled       | boolean, function        | false   | no       | Determines if the slider is disabled and its value cannot be changed                    |
 | width          | string                   | "full"  | no       | "full" or "half" width in the panel                                                     |
 | reference      | string                   | nil     | no       | A unique global reference to the control                                                |
+| readOnly       | boolean                  | -       | no       | When true, you can use the slider, but you can't insert a value manually |
+| helpUrl           | string, function      | -       | no       | A string URL "https://www.esoui.com", or a function that returns one |
 | autoSelect*    | boolean                  | false   | no       | When set to true, everything in the input field will be selected when it gains focus    |
 | inputLocation* | string                   | "below" | no       | "below" or "right". Determines where the input field is shown.                          |
 
