@@ -18,3 +18,18 @@
 | default        | number, function         | nil     | no       | Default value of the editbox which is used to reset the panel to its defaults            |
 | helpUrl        | string, function         | -       | no       | A string URL "https://www.esoui.com", or a function that returns one |
 | reference      | string                   | nil     | no       | A unique global reference to the control                                                |
+
+## Examples
+```lua
+{
+  type = "editbox",
+  name = "My Editbox",
+  tooltip = "Editbox's tooltip text.",
+  getFunc = function() return "this is some text" end,
+  setFunc = function(text) print(text) end,
+  isMultiline = false,	--boolean
+  width = "half",	--or "half" (optional)
+  warning = "Will need to reload the UI.",	--(optional)
+  default = "",	--(optional)
+},
+```
