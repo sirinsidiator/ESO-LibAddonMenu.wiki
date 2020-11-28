@@ -10,7 +10,7 @@
 | isExtraWide    | boolean                  | true    | no       | - |
 | isExtraWide    | boolean                  | true    | no       | - |
 | maxChars       | number                   | -       | no       | Number value for example 3000 |
-| textType       |                          | -       | no       | TEXT_TYPE_NUMERIC, number or function returning a number. Valid TextType numbers see: [](https://wiki.esoui.com/Globals#TextType |
+| textType       |                          | -       | no       | TEXT_TYPE_NUMERIC, number or function returning a number. Valid TextType numbers see: [TextType](https://wiki.esoui.com/Globals#TextType) |
 | width          | string                   | "full"  | no       | "full" or "half" width in the panel                                                     |
 | disabled       | boolean, function        | false   | no       | Determines if the Editbox is disabled and its value cannot be changed                   |
 | warning        | number, string, function | nil     | no       | Shows a warning icon beside the editbox which has a tooltip with some warning text       |
