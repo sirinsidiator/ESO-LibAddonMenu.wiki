@@ -5,13 +5,18 @@ Starting with LAMr22 you can also use nested submenus.
 ![A sample submenu control](images/submenu-control.jpg)  
 
 ## Data Table
-|  property |       type               | required |                            description                           |
-|:----------|:-------------------------|:---------|:-----------------------------------------------------------------|
-| type      | string                   | yes      | The widget type of this control ("submenu")                      |
-| name      | number, string, function | yes      | The text to display for the submenu                              |
-| controls  | table                    | yes      | This table contains all controls that are located in the submenu |
-| tooltip   | number, string, function | no       | The tooltip to display for the submenu                           |
-| reference | string                   | no       | A unique global reference to the control                         |
+|  property         |       type               | required |                            description                               |
+|:------------------|:-------------------------|:---------|:---------------------------------------------------------------------|
+| type              | string                   | yes      | The widget type of this control ("submenu")                          |
+| name              | number, string, function | yes      | The text to display for the submenu                                  |
+| icon              | string, function         | no       | "path/to/my/icon.dds", or function returning a string                |
+| iconTextureCoords | table, function          | no       | {left, right, top, bottom}, or function returning a table            |
+| tooltip           | string, function         | no       | The tooltip to display for the submenu                               |
+| controls          | table                    | yes      | This table contains all controls that are located in the submenu     |
+| disabled          | function , boolean       | no       | function() return db.someBooleanSetting end, or boolean              |
+| disabledLabel     | function , boolean       | no       | function() return db.someBooleanSetting end, or boolean              |
+| helpUrl           | string, function         | no       | A string URL "https://www.esoui.com", or a function that returns one |
+| reference         | string                   | no       | A unique global reference to the control                             |
 
 ## Exposed Methods
 ### control:UpdateValue()
