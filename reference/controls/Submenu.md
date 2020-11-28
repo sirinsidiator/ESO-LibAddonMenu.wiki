@@ -9,10 +9,10 @@ Starting with LAMr22 you can also use nested submenus.
 |:------------------|:-------------------------|:---------|:---------------------------------------------------------------------|
 | type              | string                   | yes      | The widget type of this control ("submenu")                          |
 | name              | number, string, function | yes      | The text to display for the submenu                                  |
+| controls          | table                    | yes      | This table contains all controls that are located in the submenu     |
 | icon              | string, function         | no       | "path/to/my/icon.dds", or function returning a string                |
 | iconTextureCoords | table, function          | no       | {left, right, top, bottom}, or function returning a table            |
 | tooltip           | string, function         | no       | The tooltip to display for the submenu                               |
-| controls          | table                    | yes      | This table contains all controls that are located in the submenu     |
 | disabled          | function , boolean       | no       | function() return db.someBooleanSetting end, or boolean              |
 | disabledLabel     | function , boolean       | no       | function() return db.someBooleanSetting end, or boolean              |
 | helpUrl           | string, function         | no       | A string URL "https://www.esoui.com", or a function that returns one |
