@@ -16,6 +16,7 @@ It shows a label followed by an On/Off button.
 | requiresReload | boolean                  | false   | no       | Appends a special warning text and shows a reload button if the value is changed    |
 | disabled       | boolean, function        | false   | no       | Determines if the checkbox is disabled and its value cannot be changed              |
 | width          | string                   | "full"  | no       | "full" or "half" width in the panel                                                 |
+| helpUrl        | string, function         | -       | no       | A string URL "https://www.esoui.com", or a function that returns one |
 | reference      | string                   | nil     | no       | A unique global reference to the control                                            |
 
 ## Exposed Methods
