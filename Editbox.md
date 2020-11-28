@@ -8,7 +8,6 @@
 | tooltip        | number, string, function | nil     | no       | The tooltip to display for the editbox                                                   |
 | isMultiline    | boolean                  | true    | no       | - |
 | isExtraWide    | boolean                  | true    | no       | - |
-| isExtraWide    | boolean                  | true    | no       | - |
 | maxChars       | number                   | -       | no       | Number value for example 3000 |
 | textType       |                          | -       | no       | TEXT_TYPE_NUMERIC, number or function returning a number. Valid TextType numbers see: [TextType](https://wiki.esoui.com/Globals#TextType) |
 | width          | string                   | "full"  | no       | "full" or "half" width in the panel                                                     |
