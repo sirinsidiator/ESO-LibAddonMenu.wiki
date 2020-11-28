@@ -3,13 +3,16 @@ The description control can be used to add a text block to your settings panel.
 ![A sample description control](images/description-control.jpg)  
 
 ## Data Table
-|  property |       type               | required |                            description                           |
-|:----------|:-------------------------|:---------|:-----------------------------------------------------------------|
-| type      | string                   | yes      | The widget type of this control ("description")                  |
-| text      | number, string, function | yes      | The description text to display                                  |
-| title     | number, string, function | no       | A title for the description block                                |
-| width     | string                   | no       | "full" or "half" width in the panel                              |
-| reference | string                   | no       | A unique global reference to the control                         |
+|  property   |       type               | required |                            description                               |
+|:------------|:-------------------------|:---------|:---------------------------------------------------------------------|
+| type        | string                   | yes      | The widget type of this control ("description")                      |
+| text        | number, string, function | yes      | The description text to display                                      |
+| title       | number, string, function | no       | A title for the description block                                    |
+| width       | string                   | no       | "full" or "half" width in the panel                                  |
+| disabled    | function , boolean       | no       | function() return db.someBooleanSetting end, or boolean              |
+| enableLinks | nil, true, handler       | no       | nil, true for default tooltips, or function OnLinkClicked handler see: [OnLinkClicked](https://wiki.esoui.com/UI_XML#OnLinkClicked) |
+| helpUrl     | string, function         | no       | A string URL "https://www.esoui.com", or a function that returns one |
+| reference   | string                   | no       | A unique global reference to the control                             |
 
 ## Exposed Methods
 ### control:UpdateValue()
