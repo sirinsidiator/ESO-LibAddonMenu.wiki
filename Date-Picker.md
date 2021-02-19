@@ -2,6 +2,7 @@
 https://www.esoui.com/downloads/info2932-LibAddonMenu-DatePickerwidget.html
 
 ![Date picker example image](https://cdn-eso.mmoui.com/preview/pvw9901.png)
+
 Description of the bullet points 1 to 6 (see image above):
 1. Previous month
 2. Select today and close date picker
