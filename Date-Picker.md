@@ -1,7 +1,15 @@
 ## This widget is not included into LibAddonMenu and needs to be separately download from www.esoui.com:
 https://www.esoui.com/downloads/info2932-LibAddonMenu-DatePickerwidget.html
 
-![Date picker example image](https://user-content.gitter-static.net/fed07f668029c152832d3dda0b3d503144480a9b/68747470733a2f2f66696c65732e6769747465722e696d2f3538366434613637643733343038636534663431336337372f326f51422f7468756d622f696d6167652e706e67)
+![Date picker example image](https://cdn-eso.mmoui.com/preview/pvw9901.png)
+Description of the bullet points 1 to 6 (see image above):
+1. Previous month
+2. Select today and close date picker
+3. Select the month from a dropdown
+4. Select the year by help of the mouse wheel, +/- buttons or enter the year into the editbox
+5. Select the current year
+6. Next month
+
 
 ## Data Table
 |  property           |  type                    | default | required |                            description                                             |
