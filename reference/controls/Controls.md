@@ -14,7 +14,9 @@ LibAddonMenu-2.0 offers many different control types that can be used to create 
 [Dropdown](Dropdown) - dropdown with text choices  
 [Icon Picker](Icon-Picker) - dropdown with icons  
 [Color Picker](Color-Picker) - ingame color picker  
-[Date Picker](Date-Picker) - non-included control: date picker  
+
+#### External input controls
+[Date Picker](Date-Picker) - Date picker  
 
 ### Misc
 [Panel](Panel) - The container for all other controls  
