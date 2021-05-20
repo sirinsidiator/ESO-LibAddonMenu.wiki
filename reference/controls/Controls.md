@@ -17,7 +17,7 @@ LibAddonMenu-2.0 offers many different control types that can be used to create 
 
 #### External input controls
 [Date Picker](Date-Picker) - Date picker  
-[OrderListBox](Order ListBox) - Manually ordered list box
+[OrderListBox](Order-ListBox) - Manually ordered list box
 
 ### Misc
 [Panel](Panel) - The container for all other controls  
