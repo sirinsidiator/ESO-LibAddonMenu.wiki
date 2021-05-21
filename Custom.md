@@ -12,7 +12,12 @@
 {
   type = "custom",
   reference = "MyAddonCustomControl", -- unique name for your control to use as reference
+  createFunc = function(customControl) --(optional) function executed as the LAM custom control was created
+    --Create your own lua controls here and use newCreatedControl:SetParent(customControl) or anchor them to customControl
+  end,
   refreshFunc = function(customControl) end, --(optional) function to call when panel/controls refresh
+  minHeight = 100, --number for the minimum height of this control 
+  maxHeight = 300, --number for the maximum height of this control 
   width = "half",	--or "half" (optional)
 },
 ```
