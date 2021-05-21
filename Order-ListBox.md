@@ -24,7 +24,6 @@ https://www.esoui.com/downloads/info3080-LibAddonMenu-OrderListBoxwidget.html
 | setFunc        | function                 | -       | yes      | function(orderedListEntries) db.listEntries = orderedListEntries
 | tooltip             | number, string, function | nil     | no       | "OrderListBox's tooltip text.", or string id or function returning a string                 |
 | width               | string                   | "full"  | no       | "full" or "half" width in the panel                                                
-| isExtraWide         | boolean                  | false   | no       | Draws the listbox extra wide
 |
 | disabled            | boolean, function        | false   | no       | Determines if the order listbox is disabled and its value cannot be changed               |
 | warning             | number, string, function | nil     | no       | Shows a warning icon beside the button which has a tooltip with some warning text  |
