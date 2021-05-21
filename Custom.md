@@ -5,7 +5,9 @@
 | reference      | string                   | -       | no       | "MyAddonCustomControl", unique name for your control to use as reference |
 | createFunc     | function                 | -       | no       | function (customControl) end, function to call when this custom control was created 
 | refreshFunc    | function                 | -       | no       | function(customControl) end, function to call when panel/controls refresh                             |
-| minHeight      | number                   | 26      | no       | number for the minimum height of this control                                                | maxHeight      | number                   | 4*26    | no       | number for the maximum height of this control. Standard is 4 * minHeight                                                 | width          | string                   | "full"  | no       | "full" or "half" width in the panel
+| minHeight      | number                   | 26      | no       | number for the minimum height of this control
+| maxHeight      | number                   | 104     | no       | number for the maximum height of this control. Standard is (minHeight) multiplied by 4
+| width          | string                   | "full"  | no       | "full" or "half" width in the panel
 
 ## Example
 ```lua
