@@ -1,0 +1,75 @@
+## This widget is not included into LibAddonMenu and needs to be separately download from www.esoui.com:
+https://www.esoui.com/downloads/info3080-LibAddonMenu-OrderListBoxwidget.html
+
+![OrderListBox example image](https://cdn-eso.mmoui.com/preview/pvw10305.png)
+
+## Possibiities:
+* Button to move a selected entry 1 up
+* Button to move a selected entry 1 down
+* Button to move a selected entry to the top
+* Button to move a selected entry to the bottom
+* All buttons can be disabled via the orderListBoxData table
+* Drag & drop of an entry (up and down)
+* Drag & drop can be disabled via the orderListBoxData table
+* Show number of position in front of the text of an entry
+* Number of position is disabled by default via the orderListBoxData table
+
+
+## Data Table
+|  property           |  type                    | default | required |                            description                                             |
+|:--------------------|:-------------------------|:--------|:---------|:-----------------------------------------------------------------------------------|
+| type                | string                   | -       | yes      | The widget type of this control ("orderlistbox")                                         |
+| name                | string                   | -       | yes      | My OrderListBox", string id or function returning a string                              |
+| getFunc        | function                 | -       | yes      | function() return db.listEntries, -- (table containing the list entries)                    |
+| setFunc        | function                 | -       | yes      | function(orderedListEntries) db.listEntries = orderedListEntries
+| tooltip             | number, string, function | nil     | no       | "OrderListBox's tooltip text.", or string id or function returning a string                 |
+| width               | string                   | "full"  | no       | "full" or "half" width in the panel                                                |
+| disabled            | boolean, function        | false   | no       | Determines if the order listbox is disabled and its value cannot be changed               |
+| warning             | number, string, function | nil     | no       | Shows a warning icon beside the button which has a tooltip with some warning text  |
+| requiresReload | boolean                  | false   | no       | Appends a special warning text and shows a reload button if the value is changed        |
+| default        | number, function         | nil     | no       | listEntries = defaults.listEntries , table of default date values (or default = defaultEntries, where defaultEntries is a table with the list entries) or a function that returns the list entries|
+| helpUrl           | string, function      | -       | no       | A string URL "https://www.esoui.com", or a function that returns one |
+| reference      | string                   | nil     | no       | A unique global reference to the control                                                |
+
+## Examples
+```lua
+settings.iconSortOrderEntries = {
+        [1] = {
+            value = "Value of the entry 1", -- or number or boolean or function returning the value of this entry
+            uniqueKey = 1, --number of the unique key of this list entry. This will not change if the order changes. Will be used to identify the entry uniquely
+            text  = "Text of this entry 1", -- or string id or function returning a string (optional)
+            tooltip = "Tooltip text shown at this entry 1", -- or string id or function returning a string (optional)
+        },
+        [2] = {
+            value = "Value of the entry 2", -- or number or boolean or function returning the value of this entry
+            uniqueKey = 2, --number of the unique key of this list entry. This will not change if the order changes. Will be used to identify the entry uniquely
+            text  = "Text of this entry 2", -- or string id or function returning a string (optional)
+            tooltip = "Tooltip text shown at this entry 2", -- or string id or function returning a string (optional)
+        },
+}
+
+{
+    type = "orderlistbox",
+    name = "Order list box 1",
+    tooltip = "Tooltip of the order list box 1",
+    listEntries = settings.iconSortOrderEntries,
+    disableDrag = false,
+    disableButtons = false,
+    showPosition = false,
+    getFunc = function() return settings.iconSortOrderEntries end,
+    setFunc = function(sortedSortListEntries)
+        settings.iconSortOrderEntries = sortedSortListEntries
+        for idx, data in ipairs(sortedSortListEntries) do
+            settings.icon[data.value].sortOrder = idx
+            settings.iconSortOrder[idx] = data.value
+        end
+    end,
+    width="full",
+    minHeight = 250,
+    maxHeight = 400,
+    disabled = function() return false  end,
+    reference = "MyAddon_Settings_IconSortOrder_OrderListBox",
+    disabled = function() return not settings.sortIcons end,
+    default = defaultSettings.iconSortOrderEntries,
+},
+```
