@@ -21,7 +21,7 @@ Description of the bullet points 1 to 6 (see image above):
 | setFunc        | function                 | -       | yes      | function(timestamp) db.timestamp=timestampr
 | tooltip             | number, string, function | nil     | no       | "Date Picker's tooltip text.", or string id or function returning a string                 |
 | width               | string                   | "full"  | no       | "full" or "half" width in the panel                                                |
-| disabled            | boolean, function        | false   | no       | Determines if the colorpicker is disabled and its value cannot be changed               |
+| disabled            | boolean, function        | false   | no       | Determines if the date picker is disabled and its value cannot be changed               |
 | warning             | number, string, function | nil     | no       | Shows a warning icon beside the button which has a tooltip with some warning text  |
 | requiresReload | boolean                  | false   | no       | Appends a special warning text and shows a reload button if the value is changed        |
 | default        | number, function         | nil     | no       | timestamp = defaults.timestamp, timestamp of default date values (or default = defaultDate, where defaultDate is a timestamp) or a function that returns the timestamp |
