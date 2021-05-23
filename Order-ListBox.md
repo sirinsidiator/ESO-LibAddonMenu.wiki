@@ -34,10 +34,10 @@ https://www.esoui.com/downloads/info3080-LibAddonMenu-OrderListBoxwidget.html
 | rowFont      | String | "ZoFontWinH4"      | no       |  String or function returning a String of the font to use for the row (optional),
 | rowMaxLineCount      | number                   | 1 | no       |  Number or function returning a number of the maximum text lines within the row. 1 = Only 1 text line, no wrapping, get's truncated. (optional)
 | rowSelectionTemplate      | String | "ZO_ThinListHighlight"      | no       | String or function returning a String defining the XML virtual template control for the selection at a row of the listEntries (optional)
-| rowSelectedCallback      | function | | | function doStuffOnSelection(rowControl, previouslySelectedData, selectedData, reselectingDuringRebuild) end, An optional callback function when a row of the listEntries got selected (optional)
-| rowHideCallback      | function | | no       |  function doStuffOnHide(rowControl, currentRowData) end, An optional callback function when a row of the listEntries got hidden (optional)
-| dataTypeSelectSound      | String | | "NONE" | String or function returning a String of a sound from the global SOUNDS table. Will be played as any row containing the datatype (1) of the orderListBox will be selected (optional)
-| dataTypeResetControlCallback      | function | | no       |  function doStuffOnReset(control) end, An optional callback function when the datatype control gets reset. (optional)
+| rowSelectedCallback      | function | nil | no | function doStuffOnSelection(rowControl, previouslySelectedData, selectedData, reselectingDuringRebuild) end, An optional callback function when a row of the listEntries got selected. The standard selection callback function, adding the selection XML template, will always run BEFORE this optional one (optional)
+| rowHideCallback      | function | nil | no       |  function doStuffOnHide(rowControl, currentRowData) end, An optional callback function when a row of the listEntries got hidden (optional)
+| dataTypeSelectSound      | String | "NONE" | no | String or function returning a String of a sound from the global SOUNDS table. Will be played as any row containing the datatype (1) of the orderListBox will be selected (optional)
+| dataTypeResetControlCallback      | function | nil | no       |  function doStuffOnReset(control) end, An optional callback function when the datatype control gets reset. (optional)
 | disableDrag    | boolean, function        | false   | no       | boolean or function returning a boolean (optional). Disable the drag&drop of the rows
 | disableButtons | boolean, function        | false   | no       | function returning a boolean (optional). Disable the move up/move down/move to top/move to bottom buttons
 | showPosition   | boolean, function        | false   | no       | or function returning a boolean (optional). Show the position number in front of the list entry
