@@ -4,15 +4,17 @@ https://www.esoui.com/downloads/info3080-LibAddonMenu-OrderListBoxwidget.html
 ![OrderListBox example image](https://cdn-eso.mmoui.com/preview/pvw10305.png)
 
 ## Possibiities:
-* Button to move a selected entry 1 up
-* Button to move a selected entry 1 down
-* Button to move a selected entry to the top
-* Button to move a selected entry to the bottom
-* All buttons can be disabled via the orderListBoxData table
-* Drag & drop of an entry (up and down)
-* Drag & drop can be disabled via the orderListBoxData table
-* Show number of position in front of the text of an entry
-* Number of position is disabled by default via the orderListBoxData table
+1. Button to move a selected entry 1 up
+1. Button to move a selected entry 1 down
+1. Button to move a selected entry to the top
+1. Button to move a selected entry to the bottom
+1. All buttons can be disabled via the orderListBoxData table
+1. Drag & drop of an entry (up and down)
+1. Show dragged list entry text as label near the cursor
+1. Auto scroll up/down if dragging entries to the upper/lower part of the list
+1. Drag & drop can be disabled via the orderListBoxData table
+1. Show number of position in front of the text of an entry
+1. Number of position is disabled by default via the orderListBoxData table
 
 
 ## Data Table
