@@ -41,6 +41,8 @@ https://www.esoui.com/downloads/info3080-LibAddonMenu-OrderListBoxwidget.html
 | disableDrag    | boolean, function        | false   | no       | boolean or function returning a boolean (optional). Disable the drag&drop of the rows
 | disableButtons | boolean, function        | false   | no       | function returning a boolean (optional). Disable the move up/move down/move to top/move to bottom buttons
 | showPosition   | boolean, function        | false   | no       | or function returning a boolean (optional). Show the position number in front of the list entry
+| showValue | boolean, function        | false   | no       | or function returning a boolean (optional). Show the value of the entry after the list entry text, surrounded by []
+| showValueAtTooltip | boolean, function        | false   | no       | or function returning a boolean (optional). Show the value of the entry after the tooltip text, surrounded by []
 | disabled            | boolean, function        | false   | no       | Determines if the order listbox is disabled and its value cannot be changed               | warning             | number, string, function | nil     | no       | Shows a warning icon beside the button which has a tooltip with some warning text  
 | requiresReload | boolean                  | false   | no       | Appends a special warning text and shows a reload button if the value is changed        
 | default        | number, function         | nil     | no       | listEntries = defaults.listEntries , table of default date values (or default = defaultEntries, where defaultEntries is a table with the list entries) or a function that returns the list entries
