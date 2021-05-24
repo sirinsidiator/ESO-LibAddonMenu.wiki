@@ -15,6 +15,8 @@ https://www.esoui.com/downloads/info3080-LibAddonMenu-OrderListBoxwidget.html
 1. Drag & drop can be disabled via the orderListBoxData table
 1. Show number of position in front of the text of an entry
 1. Number of position is disabled by default via the orderListBoxData table
+1. Show value of entry after the entry text (surrounded by [])
+1. Show value of entry after the tooltip text of an entry (surrounded by [])
 
 
 ## Data Table
