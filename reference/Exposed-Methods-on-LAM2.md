@@ -36,7 +36,7 @@ Opens to a specific addon's option panel.
 
 Usage:
 
-	panel = userdata; the panel returned by the :RegisterOptionsPanel method
+	panel = userdata; the panel returned by the :RegisterAddonPanel method
 
 ### REGISTER WIDGET (advanced)
 
