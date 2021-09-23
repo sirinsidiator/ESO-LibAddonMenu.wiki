@@ -15,7 +15,7 @@ Optionally you can also require a specific minimum version of LAM, in case you r
 
 In your code you can then access the library via the global variable "LibAddonMenu2" and start creating your settings panel and controls:
 ```lua
-local LAM = LibAddonMenu2
+local LAM2 = LibAddonMenu2
 --holds a reference to the library table
 ```
 
@@ -35,7 +35,7 @@ Example using only the required fields:
 Then register your addon with LAM2 along with this table. The first arg passed to the function is a unique reference to your addon panel - this will be used as the panel’s global name, so be specific.
 
 ```lua
-    local LAM = LibAddonMenu2
+    local LAM2 = LibAddonMenu2
     LAM2:RegisterAddonPanel("MyAddonOptions", panelData)
 ```
 
