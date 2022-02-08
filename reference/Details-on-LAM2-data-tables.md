@@ -86,7 +86,6 @@ This control serves as a container for your custom created content. It has dimen
 * **height** = 10, (optional)
 * **alpha** = 0.25, (optional)
 * **reference** = "MyAddonDivider" -- unique global reference to control (optional)
-* **helpUrl** = "https://www.esoui.com/portal.php?id=218&a=faq", -- a string URL or a function that returns the string URL (optional)
 
 ### DROPDOWN
 
@@ -202,4 +201,3 @@ Creates a collapsible submenu to hold other controls. These controls should have
 * **tooltip** = "Image's tooltip text.", -- or string id or function returning a string (optional)
 * **width** = "full", --or "half" (optional)
 * **reference** = "MyAddonTexture" --(optional) unique global reference to control
-* **helpUrl** = "https://www.esoui.com/portal.php?id=218&a=faq", -- a string URL or a function that returns the string URL (optional)
