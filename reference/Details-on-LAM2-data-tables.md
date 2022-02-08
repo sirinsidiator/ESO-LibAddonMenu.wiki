@@ -16,7 +16,6 @@ Below you will find each control type provided by LibAddonMenu-2.0, and the deta
 * **registerForRefresh** = true, --boolean (optional) (will refresh all options controls when a setting is changed and when the panel is shown)
 * **registerForDefaults** = true, --boolean (optional) (will set all options controls back to default values)
 * **resetFunc** = function() print("defaults reset") end, --(optional) custom function to run after settings are reset to defaults
-* **helpUrl** = "https://www.esoui.com/portal.php?id=218&a=faq", -- a string URL or a function that returns the string URL (optional)
 
 ### BUTTON
 
@@ -30,6 +29,7 @@ Below you will find each control type provided by LibAddonMenu-2.0, and the deta
 * **isDangerous** = false, -- boolean, if set to true, the button text will be red and a confirmation dialog with the button label and warning text will show on click before the callback is executed (optional)
 * **warning** = "Will need to reload the UI.", --(optional)
 * **reference** = "MyAddonButton", -- unique global reference to control (optional)
+* **helpUrl** = "https://www.esoui.com/portal.php?id=218&a=faq", -- a string URL or a function that returns the string URL (optional)
 
 ### CHECKBOX
 
@@ -44,6 +44,7 @@ Below you will find each control type provided by LibAddonMenu-2.0, and the deta
 * **requiresReload** = false, -- boolean, if set to true, the warning text will contain a notice that changes are only applied after an UI reload and any change to the value will make the "Apply Settings" button appear on the panel which will reload the UI when pressed (optional)
 * **default** = defaults.var, -- a boolean or function that returns a boolean (optional)
 * **reference** = "MyAddonCheckbox", -- unique global reference to control (optional)
+* **helpUrl** = "https://www.esoui.com/portal.php?id=218&a=faq", -- a string URL or a function that returns the string URL (optional)
 
 ### COLORPICKER
 
@@ -58,6 +59,7 @@ Below you will find each control type provided by LibAddonMenu-2.0, and the deta
 * **requiresReload** = false, -- boolean, if set to true, the warning text will contain a notice that changes are only applied after an UI reload and any change to the value will make the "Apply Settings" button appear on the panel which will reload the UI when pressed (optional)
 * **default** = {r = defaults.r, g = defaults.g, b = defaults.b, a = defaults.a}, --(optional) table of default color values (or default = defaultColor, where defaultColor is a table with keys of r, g, b[, a]) or a function that returns the color
 * **reference** = "MyAddonColorpicker" -- unique global reference to control (optional)
+* **helpUrl** = "https://www.esoui.com/portal.php?id=218&a=faq", -- a string URL or a function that returns the string URL (optional)
 
 ### CUSTOM
 This control serves as a container for your custom created content. It has dimension constraints set on it which allow it to have a max height of 100.
@@ -66,6 +68,7 @@ This control serves as a container for your custom created content. It has dimen
 * **reference** = "MyAddonCustomControl", --(optional) unique name for your control to use as reference
 * **refreshFunc** = function(customControl) end, --(optional) function to call when panel/controls refresh
 * **width** = "full", --or "half" (optional)
+* **helpUrl** = "https://www.esoui.com/portal.php?id=218&a=faq", -- a string URL or a function that returns the string URL (optional)
 
 ### DESCRIPTION
 
@@ -75,6 +78,7 @@ This control serves as a container for your custom created content. It has dimen
 * **width** = "full", --or "half" (optional)
 * **disabled** = function() return db.someBooleanSetting end, --or boolean (optional)
 * **reference** = "MyAddonDescription" -- unique global reference to control (optional)
+* **helpUrl** = "https://www.esoui.com/portal.php?id=218&a=faq", -- a string URL or a function that returns the string URL (optional)
 
 ### DIVIDER
 * **type** = "divider",
@@ -82,6 +86,7 @@ This control serves as a container for your custom created content. It has dimen
 * **height** = 10, (optional)
 * **alpha** = 0.25, (optional)
 * **reference** = "MyAddonDivider" -- unique global reference to control (optional)
+* **helpUrl** = "https://www.esoui.com/portal.php?id=218&a=faq", -- a string URL or a function that returns the string URL (optional)
 
 ### DROPDOWN
 
@@ -101,6 +106,7 @@ This control serves as a container for your custom created content. It has dimen
 * **requiresReload** = false, -- boolean, if set to true, the warning text will contain a notice that changes are only applied after an UI reload and any change to the value will make the "Apply Settings" button appear on the panel which will reload the UI when pressed (optional)
 * **default** = defaults.var, -- default value or function that returns the default value (optional)
 * **reference** = "MyAddonDropdown" -- unique global reference to control (optional)
+* **helpUrl** = "https://www.esoui.com/portal.php?id=218&a=faq", -- a string URL or a function that returns the string URL (optional)
 
 ### EDITBOX
 
@@ -117,6 +123,7 @@ This control serves as a container for your custom created content. It has dimen
 * **requiresReload** = false, -- boolean, if set to true, the warning text will contain a notice that changes are only applied after an UI reload and any change to the value will make the "Apply Settings" button appear on the panel which will reload the UI when pressed (optional)
 * **default** = defaults.text, -- default value or function that returns the default value (optional)
 * **reference** = "MyAddonEditbox" -- unique global reference to control (optional)
+* **helpUrl** = "https://www.esoui.com/portal.php?id=218&a=faq", -- a string URL or a function that returns the string URL (optional)
 
 ### HEADER
 Displays a header with a divider above the text.
@@ -125,6 +132,7 @@ Displays a header with a divider above the text.
 * **name** = "My Header", -- or string id or function returning a string
 * **width** = "full", --or "half" (optional)
 * **reference** = "MyAddonHeader" -- unique global reference to control (optional)
+* **helpUrl** = "https://www.esoui.com/portal.php?id=218&a=faq", -- a string URL or a function that returns the string URL (optional)
 
 ### ICONPICKER
 
@@ -146,6 +154,7 @@ Displays a header with a divider above the text.
 * **requiresReload** = false, -- boolean, if set to true, the warning text will contain a notice that changes are only applied after an UI reload and any change to the value will make the "Apply Settings" button appear on the panel which will reload the UI when pressed (optional)
 * **default** = defaults.var, -- default value or function that returns the default value (optional)
 * **reference** = "MyAddonIconPicker" -- unique global reference to control (optional)
+* **helpUrl** = "https://www.esoui.com/portal.php?id=218&a=faq", -- a string URL or a function that returns the string URL (optional)
 
 ### SLIDER
 
@@ -168,6 +177,7 @@ Displays a header with a divider above the text.
 * **requiresReload** = false, -- boolean, if set to true, the warning text will contain a notice that changes are only applied after an UI reload and any change to the value will make the "Apply Settings" button appear on the panel which will reload the UI when pressed (optional)
 * **default** = defaults.var, -- default value or function that returns the default value (optional)
 * **reference** = "MyAddonSlider" -- unique global reference to control (optional)
+* **helpUrl** = "https://www.esoui.com/portal.php?id=218&a=faq", -- a string URL or a function that returns the string URL (optional)
 
 ### SUBMENU
 Creates a collapsible submenu to hold other controls. These controls should have their data tables stored in the submenu's "controls" field, rather in the main group with the controls in the main display. Indexing of the controls table can begin at 1. This is the only control that cannot have its width changed.
@@ -181,6 +191,7 @@ Creates a collapsible submenu to hold other controls. These controls should have
 * **disabled** = function() return db.someBooleanSetting end, --or boolean (optional)
 * **disabledLabel** = function() return db.someBooleanSetting end, --or boolean (optional)
 * **reference** = "MyAddonSubmenu" --(optional) unique global reference to control
+* **helpUrl** = "https://www.esoui.com/portal.php?id=218&a=faq", -- a string URL or a function that returns the string URL (optional)
 
 ### TEXTURE
 
@@ -191,3 +202,4 @@ Creates a collapsible submenu to hold other controls. These controls should have
 * **tooltip** = "Image's tooltip text.", -- or string id or function returning a string (optional)
 * **width** = "full", --or "half" (optional)
 * **reference** = "MyAddonTexture" --(optional) unique global reference to control
+* **helpUrl** = "https://www.esoui.com/portal.php?id=218&a=faq", -- a string URL or a function that returns the string URL (optional)
