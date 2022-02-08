@@ -16,6 +16,7 @@ Below you will find each control type provided by LibAddonMenu-2.0, and the deta
 * **registerForRefresh** = true, --boolean (optional) (will refresh all options controls when a setting is changed and when the panel is shown)
 * **registerForDefaults** = true, --boolean (optional) (will set all options controls back to default values)
 * **resetFunc** = function() print("defaults reset") end, --(optional) custom function to run after settings are reset to defaults
+* **helpUrl** = "https://www.esoui.com/portal.php?id=218&a=faq", -- a string URL or a function that returns the string URL (optional)
 
 ### BUTTON
 
