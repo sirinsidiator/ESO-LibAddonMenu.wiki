@@ -7,7 +7,7 @@ You need to compare this to the reference you receive from RegisterAddonPanel to
 Fires after all controls for a specific LAM panel have been created when it is first opened.
 ```lua
 CALLBACK_MANAGER:RegisterCallback("LAM-PanelControlsCreated", function(panel)
-    if not panel == myPanel then return end
+    if panel ~= myPanel then return end
     -- do something
 end)
 ```
@@ -18,7 +18,7 @@ Fires when a LAM panel is opened on entering the menu or selecting a specific ad
 Only fires once, even when the same addon is selected multiple times in a row.
 ```lua
 CALLBACK_MANAGER:RegisterCallback("LAM-PanelOpened", function(panel)
-    if not panel == myPanel then return end
+    if panel ~= myPanel then return end
     -- do something
 end)
 ```
@@ -30,7 +30,7 @@ This callback may fire multiple times in a row, so make sure to keep your code l
 Also make sure to never trigger another refresh inside the callback or you may crash the game.
 ```lua
 CALLBACK_MANAGER:RegisterCallback("LAM-RefreshPanel", function(panel)
-    if not panel == myPanel then return end
+    if panel ~= myPanel then return end
     -- do something
 end)
 ```
@@ -40,7 +40,7 @@ end)
 Fires when a LAM panel is closed, either because the menu was left, or a different addon panel was selected.
 ```lua
 CALLBACK_MANAGER:RegisterCallback("LAM-PanelClosed", function(panel)
-    if not panel == myPanel then return end
+    if panel ~= myPanel then return end
     -- do something
 end)
 ```
