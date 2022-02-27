@@ -6,6 +6,7 @@
 
 **Reference**  
 [Exposed Methods on LAM2](Exposed-Methods-on-LAM2)  
+[LAM2 callbacks](LAM2-callbacks)  
 [Details on LAM2 data tables](Details-on-LAM2-data-tables)  
 [LAM2 control widgets](Controls)  
 
