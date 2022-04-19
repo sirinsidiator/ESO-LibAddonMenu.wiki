@@ -3,7 +3,10 @@ It shows a label followed by a slider with input field.
 The slider can be controlled by clicking and dragging or with the help of the mouse wheel. 
 Values can also be entered via the input field below the slider.
 
-![A sample slider control](images/soundslider-control.jpg)  
+https://www.esoui.com/downloads/info3346-LibAddonMenu-SoundSliderwidget.html
+
+![SoundSlider example image](https://cdn-eso.mmoui.com/preview/pvw11362.png)
+
 
 ## Data Table
 |  property      |       type               | default | required |                            description                                                  |
