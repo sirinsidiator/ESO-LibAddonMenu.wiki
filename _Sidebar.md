@@ -15,5 +15,5 @@
 
 **External controls**  
 [DatePicker widget](https://www.esoui.com/downloads/info2932-LibAddonMenu-DatePickerwidget.html)<br>
-[OrderListBox widget](https://www.esoui.com/downloads/info3080-LibAddonMenu-OrderListBoxwidget.html)
+[OrderListBox widget](https://www.esoui.com/downloads/info3080-LibAddonMenu-OrderListBoxwidget.html)<br>
 [SoundSlider widget](https://www.esoui.com/downloads/infoxxxx-LibAddonMenu-SoundSliderwidget.html)
