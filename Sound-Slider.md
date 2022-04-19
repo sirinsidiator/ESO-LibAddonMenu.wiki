@@ -46,8 +46,22 @@ This method updates the disabled state of the slider based on the resolved value
 Only is exposed when the warning property or the requiresReload property is set.
 This method updates the warning of the slider based on the resolved value of the warning and requiresReload property.
 
+
+## API functions
+```lua
+--Global function to convert the soundSlider soundIndex to the internal SOUNDS name, which you can play via the
+--API function PlaySound(internal_sound_name)
+--Parameters: soundIndex number of the soundSlider's getFunc.
+-->Will only work if the soundSlider's soundSliderData table entry saveSoundIndex == true! Else the getFunc's returned
+-->value will be the internal_sound_name String already!
+--Returns nilable:internal_sound_name String
+function ConvertLAMSoundSliderSoundIndexToName(soundIndex)
+```
+
 ## Examples
 ```lua
+
+--LAM sound slider control added to options panel
 LAM:RegisterOptionControls(panelName, {
 {
             type = 'soundslider',
@@ -66,4 +80,9 @@ LAM:RegisterOptionControls(panelName, {
             reference = "MyAddonSoundSlider1",
         }
 })
+
+--Convert the soundSlider's soundIndex to a playable internal_sound_name String
+--This will only work if the soundSlider's soundSliderData table's entry saveSoundIndex == true (saving the index instead of the internal_sound_name)
+local internalSoundName = ConvertLAMSoundSliderSoundIndexToName(myAddon.settings.soundIndex1)
+if internalSoundName ~= nil then PlaySound(internalSoundName) end
 ```
