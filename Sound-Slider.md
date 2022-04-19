@@ -46,31 +46,21 @@ This method updates the warning of the slider based on the resolved value of the
 ## Examples
 ```lua
 LAM:RegisterOptionControls(panelName, {
-	{
-		type = "slider",
-		name = "My Slider",
-		getFunc = function() return saveData.myNumber end,
-		setFunc = function(value) saveData.myNumber = value end,
-		min = 0,
-		max = 100,
-		default = defaultData.myNumber,
-		reference = "MyAddonSlider"
-	}
+{
+            type = 'soundslider',
+            name = "My sound slider 1",
+            tooltip = "This is a sound slider, number 1",
+            playSound = true, --play the sound upon selection
+            showSoundName = true, --show the sound name at the slider's label and tooltip
+            saveSoundIndex = false, -- save the sound name, not the index (index could change)
+            getFunc = function()
+                return myAddon.settings.soundName1
+            end,
+            setFunc = function(value)
+                myAddon.settings.soundName1 = value
+            end,
+            default = myAddon.settingsDefault.soundName1,
+            reference = "MyAddonSoundSlider1",
+        }
 })
-```
-
-```lua
-local controls = {}
-controls[#controls + 1] = {
-	type = "slider",
-	name = "My Other Slider",
-	getFunc = function() return saveData.myOtherNumber end,
-	setFunc = function(value) saveData.myOtherNumber = value end,
-	min = 0,
-	max = 1,
-	step = 0.01,
-	decimals = 2,
-	width = "half"
-}
-LAM:RegisterOptionControls(panelName, controls)
 ```
