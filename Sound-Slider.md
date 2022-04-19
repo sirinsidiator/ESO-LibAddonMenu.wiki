@@ -3,7 +3,7 @@ It shows a label followed by a slider with input field.
 The slider can be controlled by clicking and dragging or with the help of the mouse wheel. 
 Values can also be entered via the input field below the slider.
 
-![A sample slider control](images/slider-control.jpg)  
+![A sample slider control](images/soundslider-control.jpg)  
 
 ## Data Table
 |  property      |       type               | default | required |                            description                                                  |
