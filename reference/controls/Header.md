@@ -11,6 +11,7 @@ It shows text formatted as a header with a divider above.
 | width     | string                   | no       | "full" or "half" width in the panel                                  |
 | helpUrl   | string, function         | no       | A string URL "https://www.esoui.com", or a function that returns one |
 | reference | string                   | no       | A unique global reference to the control                             |
+| tooltip   | number, string, function | no       | The tooltip to display for the Header                                |
 
 ## Exposed Methods
 ### control:UpdateValue()
