@@ -13,6 +13,7 @@ The description control can be used to add a text block to your settings panel.
 | enableLinks | nil, true, handler       | no       | nil, true for default tooltips, or function OnLinkClicked handler see: [OnLinkClicked](https://wiki.esoui.com/UI_XML#OnLinkClicked) |
 | helpUrl     | string, function         | no       | A string URL "https://www.esoui.com", or a function that returns one |
 | reference   | string                   | no       | A unique global reference to the control                             |
+| tooltip     | number, string, function | no       | The tooltip to display for the Description                           |
 
 ## Exposed Methods
 ### control:UpdateValue()
