@@ -41,7 +41,7 @@ LibShifterBox API and callbacks: https://github.com/klingo/ESO-LibShifterBox#api
 | name                | string                   | -       | yes      | My DualListBox", string id or function returning a string                              |
 | width                | number | 50       | yes      | number or function returning a number for the width of both list boxes together. If > the width of the LAM control container then the width will be the LAM control container's width.
 | height               | number | 26       | yes      | number or function returning a number for the height of both list boxes together. minHeight of the LAM control needs to be >= this value! If > maxHeight then maxHeight of the LAM contro will be used.
-| _**customSettings **_| table | { ... see below at "customSettings description" ... } | yes  | The custom setzup parameters of LibShifterBox API/callbacks
+| _**customSettings **_| table | { ... see below at "customSettings description" ... } | yes  | The custom setup parameters of LibShifterBox API/callbacks
 
 
 ## customSettings description
@@ -50,6 +50,9 @@ LibShifterBox API and callbacks: https://github.com/klingo/ESO-LibShifterBox#api
 | showMoveAllButtons| boolean | yes       | no| the >> and << buttons to move all entries can be hidden if set to false (default = true). (optional)
 | dragDropEnabled| boolean  | yes       | no| entries can be moved between lsit with drag-and-drop (default = true)
 | sortEnabled| boolean | yes       | no| sorting of the entries can be disabled (default = true)
+| _**leftList**_| table | { ... see below at "leftList description" ... } | yes  | The custom setup parameters of LibShifterBox left list
+| _**rightList**_| table | { ... see below at "rightList description" ... } | yes  | The custom setup parameters of LibShifterBox right list
+| _**callbackRegister**_| table | { ... see below at "callbackRegister description" ... } | yes  | The custom setup parameters of LibShifterBox callbacks
 
 
 ## Examples
