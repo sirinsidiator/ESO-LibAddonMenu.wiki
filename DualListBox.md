@@ -21,19 +21,19 @@ LibShifterBox API and callbacks: https://github.com/klingo/ESO-LibShifterBox#api
 | type                | string                   | -       | yes      | The widget type of this control ("duallistbox")                                         |
 | name                | string                   | -       | yes      | My DualListBox", string id or function returning a string                              |
 | tooltip             | number, string, function | nil     | no       | "OrderListBox's tooltip text.", or string id or function returning a string                 |
-| reference      | string                   | nil     | no       | A unique global reference to the control |
-| width               | string                   | "full"  | no       | "full" or "half" width in the panel    |                                            
-| minHeight      | number                   | 125      | no       | number for the minimum height of this control. Standard is (rowMinHeight = 25) multiplied by 5 |
-| maxHeight      | number                   | 125     | no       | number for the maximum height of this control. Standard is (minHeight) |
-| getFuncLeftList| function                 | -       | yes      | function() return db.leftListTable, -- (table containing the list entries. The list entries of the left and right list combined MUST use unique keys!)                    |
-| setFuncLeftList| function                 | -       | yes      | function(listEntries) db.leftListTable = listEntries|                       |
-| getFuncRightList| function                | -       | yes      | function() return db.rightListTable, -- (table containing the list entries. The list entries of the left and right list combined MUST use unique keys!)                    |
-| setFuncRightList| function                | -       | yes      | function(listEntries) db.rightListTable= listEntries| |
-| defaultLeftList| table                    | -       | yes      | { [1] = "Test", [2] = "Test2" }   |
-| defaultRightList| table                   | -       | yes      | { [3] = "Value1", [4] = "Value2" }|
+| reference      | string                   | nil     | no       | A unique global reference to the control 
+| width               | string                   | "full"  | no       | "full" or "half" width in the panel    |                                           
+| minHeight      | number                   | 125      | no       | number for the minimum height of this control. Standard is (rowMinHeight = 25) multiplied by 5 
+| maxHeight      | number                   | 125     | no       | number for the maximum height of this control. Standard is (minHeight) 
+| getFuncLeftList| function                 | -       | yes      | function() return db.leftListTable, -- (table containing the list entries. The list entries of the left and right list combined MUST use unique keys!)                    
+| setFuncLeftList| function                 | -       | yes      | function(listEntries) db.leftListTable = listEntries end
+| getFuncRightList| function                | -       | yes      | function() return db.rightListTable, -- (table containing the list entries. The list entries of the left and right list combined MUST use unique keys!)                    
+| setFuncRightList| function                | -       | yes      | function(listEntries) db.rightListTable= listEntries
+| defaultLeftList| table                    | -       | yes      | { [1] = "Test", [2] = "Test2" } --table or function returning a table with the default entries at the left list (optional). Left and right list's keys must be unique in total!  
+| defaultRightList| table                   | -       | yes      | { [3] = "Value1", [4] = "Value2" } --table or function returning a table with the default entries at the right list (optional). Left and right list's keys must be unique in total!
 
 
-| rowHeight      | number                   | 25      | no       | function() return db.rowHeightNumber end, --or number for the height of the row of the entries in listEntries. Default: 25 (optional)
+| rowHeight      | number                   | 25      | no       | function() return db.rowHeightNumber end, --or number for the height of the row of the entries in listEntries. Default: 25 (optional) |
 | rowTemplate      | String | "LAM2_Orderlistbox_<br>Widget_Scrolllist_Row" | no       | String or function returning String defining the XML virtual template control for a row of the listEntries (optional)
 | rowFont      | String | "ZoFontWinH4"      | no       |  String or function returning a String of the font to use for the row (optional),
 | rowMaxLineCount      | number                   | 1 | no       |  Number or function returning a number of the maximum text lines within the row. 1 = Only 1 text line, no wrapping, get's truncated. (optional)
