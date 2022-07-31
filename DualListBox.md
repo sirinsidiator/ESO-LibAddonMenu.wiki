@@ -55,6 +55,22 @@ LibShifterBox API and callbacks: https://github.com/klingo/ESO-LibShifterBox#api
 | _**callbackRegister**_| table | { ... see below at "callbackRegister description" ... } | yes  | The custom setup parameters of LibShifterBox callbacks
 
 
+
+## leftList description
+|  property           |  type                    | default | required |                            description                                             |
+|:--------------------|:-------------------------|:--------|:---------|:-----------------------------------------------------------------------------------|
+
+
+## rightList description
+See leftList description, the parameters at the rightList subtable are the same.
+
+## callbackRegister description
+|  property           |  type                    | default | required |                            description                                             |
+|:--------------------|:-------------------------|:--------|:---------|:-----------------------------------------------------------------------------------|
+
+
+
+
 ## Examples
 ```lua
 
