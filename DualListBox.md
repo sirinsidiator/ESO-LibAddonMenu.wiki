@@ -31,27 +31,13 @@ LibShifterBox API and callbacks: https://github.com/klingo/ESO-LibShifterBox#api
 | setFuncRightList| function                | -       | yes      | function(listEntries) db.rightListTable= listEntries  -- Saving a table for the right list entries, where table uses a unique number (accross left & right list!) key and a String as value,
 | defaultLeftList| table                    | -       | yes      | { [1] = "Test", [2] = "Test2" } --table or function returning a table with the default entries at the left list (optional). Left and right list's keys must be unique in total!
 | defaultRightList| table                   | -       | yes      | { [3] = "Value1", [4] = "Value2" } --table or function returning a table with the default entries at the right list (optional). Left and right list's keys must be unique in total!
-| resetFunc | function                 | -       | no  | function(customControl) our code to reset the 2 listBoxes now. customControl.dualListBox provides functions ClearLeftList(), ClearRightList(), AddEntriesToLeftList(listEntries), AddEntriesToRightList(listEntries)  end (optional),
-|
-|
-|
-| rowHeight      | number                   | 25      | no       | function() return db.rowHeightNumber end, --or number for the height of the row of the entries in listEntries. Default: 25 (optional) |
-| rowTemplate      | String | "LAM2_Orderlistbox_<br>Widget_Scrolllist_Row" | no       | String or function returning String defining the XML virtual template control for a row of the listEntries (optional)
-| rowFont      | String | "ZoFontWinH4"      | no       |  String or function returning a String of the font to use for the row (optional),
-| rowMaxLineCount      | number                   | 1 | no       |  Number or function returning a number of the maximum text lines within the row. 1 = Only 1 text line, no wrapping, get's truncated. (optional)
-| rowSelectionTemplate      | String | "ZO_ThinListHighlight"      | no       | String or function returning a String defining the XML virtual template control for the selection at a row of the listEntries (optional)
-| rowSelectedCallback      | function | nil | no | function doStuffOnSelection(rowControl, previouslySelectedData, selectedData, reselectingDuringRebuild) end, An optional callback function when a row of the listEntries got selected. The standard selection callback function, adding the selection XML template, will always run BEFORE this optional one (optional)
-| rowHideCallback      | function | nil | no       |  function doStuffOnHide(rowControl, currentRowData) end, An optional callback function when a row of the listEntries got hidden (optional)
-| dataTypeSelectSound      | String | "NONE" | no | String or function returning a String of a sound from the global SOUNDS table. Will be played as any row containing the datatype (1) of the orderListBox will be selected (optional)
-| dataTypeResetControlCallback      | function | nil | no       |  function doStuffOnReset(control) end, An optional callback function when the datatype control gets reset. (optional)
-| disableDrag    | boolean, function        | false   | no       | boolean or function returning a boolean (optional). Disable the drag&drop of the rows
-| disableButtons | boolean, function        | false   | no       | function returning a boolean (optional). Disable the move up/move down/move to top/move to bottom buttons
-| showPosition   | boolean, function        | false   | no       | or function returning a boolean (optional). Show the position number in front of the list entry
-| showValue | boolean, function        | false   | no       | or function returning a boolean (optional). Show the value of the entry after the list entry text, surrounded by []
-| showValueAtTooltip | boolean, function        | false   | no       | or function returning a boolean (optional). Show the value of the entry after the tooltip text, surrounded by []
-| disabled            | boolean, function        | false   | no       | Determines if the order listbox is disabled and its value cannot be changed               | warning             | number, string, function | nil     | no       | Shows a warning icon beside the button which has a tooltip with some warning text  
-| requiresReload | boolean                  | false   | no       | Appends a special warning text and shows a reload button if the value is changed        
-| default        | number, function         | nil     | no       | listEntries = defaults.listEntries , table of default date values (or default = defaultEntries, where defaultEntries is a table with the list entries) or a function that returns the list entries
+| resetFunc | function                 | -       | no  | function(customControl) our code to reset the 2 listBoxes now. customControl.dualListBox provides functions ClearLeftList(), ClearRightList(), AddEntriesToLeftList(listEntries), AddEntriesToRightList(listEntries)  end ,
+| refreshFunc | function                 | -       | no  | function(customControl) end -- function to call when panel/controls refresh (optional) ,
+| disabled            | boolean, function        | false   | no       | Determines if the duallistbox is disabled and its entries cannot be changed               
+| setupData | table | { ... see below at "SetupData description" ... } | yes  | --The overall dual list box control setup data
+
+
+## SetupData description
 
 ## Examples
 ```lua
