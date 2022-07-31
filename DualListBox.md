@@ -63,6 +63,13 @@ LibShifterBox API and callbacks: https://github.com/klingo/ESO-LibShifterBox#api
 | title | string                   | ""       | no | the title/header of the list (default = "")                          
 | rowHeight| number| 32       | no | the height of an individual row/entry (default = 32)                        
 | rowTemplateName| string                   | "ShifterBoxEntryTemplate"       | no| an individual XML (cirtual) control can be provided for the rows/entries (default = "ShifterBoxEntryTemplate"). (optional)
+| emptyListText| string                   | GetString(LIBSHIFTERBOX_EMPTY)      | no | the text to be displayed if there are no entries left in the list (default = GetString(LIBSHIFTERBOX_EMPTY))                          
+| fontSize| number| 18| no | size of the font (default = 18)                       
+| rowDataTypeSelectSound| Sound | ""       | no | an optional String for an internal soundName to play when a row of this data type is selected (default = SOUNDS.ABILITY_SLOTTED).                        
+| rowOnMouseRightClick| function| nil       | no      | function(rowControl, data)  end --an optional callback function when a right-click is done inside a row element (e.g. for custom context menus)                           
+| rowSetupCallback| function| nil       | no      | function(rowControl, data) end -- function that will be called when a control of this type becomes visible                            
+| rowSetupAdditionalDataCallback| function| nil       | no      | function(rowControl, data)  end -- an optional function to extended data table of the row with additional data during the 'rowSetupCallback'                           
+| rowResetControlCallback| function| nil       | no      | function(rowControl, data)  end  -- an optional callback function when the datatype control gets reset                          
 
 
 ## rightList description
