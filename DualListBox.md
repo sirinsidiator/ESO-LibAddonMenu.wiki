@@ -2,6 +2,7 @@
 https://www.esoui.com/downloads/info3434.html
 
 **This widget needs the library LibShifterBox as depencency**: https://www.esoui.com/downloads/info2444-LibShifterBox.html
+LibShifterBox API and callbacks: https://github.com/klingo/ESO-LibShifterBox#api-reference
 
 ![DualListBox example image](https://cdn-eso.mmoui.com/preview/pvw11741.png)
 
@@ -10,7 +11,8 @@ https://www.esoui.com/downloads/info3434.html
 1. Button to move all selected entries to the left
 1. Button to move all entries to the right
 1. Button to move all entries to the left
-1. Drag drop selected entries
+1. Drag drop selected entries(left/right)
+1. Sort left / right list with a header button
 1. Callbacks upon move, highlight, mouseOver of entries, according to documnetation of LibShifterBox
 
 ## Data Table
@@ -185,3 +187,7 @@ local settings = ZO_SavedVars:NewAccountWide(MyAddonSVTableName, 1, "settingsFor
 },
 
 ```
+
+## Known problems:
+The LAM reset to defaults will start to work as LibAddonMenu-2.0 will integrate the needed changes to panel.lua, function ForceDefaults(panel):
+Add new widegt.data.resetFunc support: https://github.com/sirinsidiator/ESO-LibAddonMenu/pull/130
