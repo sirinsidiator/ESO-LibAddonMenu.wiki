@@ -3,7 +3,7 @@ https://www.esoui.com/downloads/info3080-LibAddonMenu-OrderListBoxwidget.html
 
 ![OrderListBox example image](https://cdn-eso.mmoui.com/preview/pvw10305.png)
 
-## Possibiities:
+## Possibilities:
 1. Button to move a selected entry 1 up
 1. Button to move a selected entry 1 down
 1. Button to move a selected entry to the top
