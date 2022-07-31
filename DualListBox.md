@@ -59,7 +59,7 @@ LibShifterBox API and callbacks: https://github.com/klingo/ESO-LibShifterBox#api
 ## leftList description
 |  property           |  type                    | default | required |                            description                                             |
 |:--------------------|:-------------------------|:--------|:---------|:-----------------------------------------------------------------------------------|
-
+| name                | string                   | -       | yes      | My DualListBox", string id or function returning a string                              
 
 ## rightList description
 See leftList description, the parameters at the rightList subtable are the same.
@@ -67,8 +67,11 @@ See leftList description, the parameters at the rightList subtable are the same.
 ## callbackRegister description
 |  property           |  type                    | default | required |                            description                                             |
 |:--------------------|:-------------------------|:--------|:---------|:-----------------------------------------------------------------------------------|
+| LibShifterBox.EVENT_LEFT_LIST_ROW_ON_MOUSE_ENTER| function| nil       | no      | function(rowControl, shifterBox, data) d("LSB: LeftListRowOnMouseEnter") end                            
+| LibShifterBox.EVENT_RIGHT_LIST_ROW_ON_MOUSE_ENTER| function| nil       | no      | function(rowControl, shifterBox, data) d("LSB: RightListRowOnMouseEnter") end                            
 
-
+ **For a complete list of the events please visit the LibShifterBox documentation:**
+ https://github.com/klingo/ESO-LibShifterBox#api-reference  Search for "ShifterBox:RegisterCallback"
 
 
 ## Examples
