@@ -19,8 +19,6 @@ LibShifterBox API and callbacks: https://github.com/klingo/ESO-LibShifterBox#api
 |  property           |  type                    | default | required |                            description                                             |
 |:--------------------|:-------------------------|:--------|:---------|:-----------------------------------------------------------------------------------|
 | type                | string                   | -       | yes      | The widget type of this control ("duallistbox")                                         |
-| name                | string                   | -       | yes      | My DualListBox", string id or function returning a string                              |
-| tooltip             | number, string, function | nil     | no       | "OrderListBox's tooltip text.", or string id or function returning a string                 |
 | reference      | string                   | nil     | no       | A unique global reference to the control 
 | width               | string                   | "full"  | no       | "full" or "half" width in the panel    |                                           
 | minHeight      | number                   | 26      | no       | number for the minimum height of this control. Standard is (rowMinHeight = 25) multiplied by 5 
@@ -34,10 +32,16 @@ LibShifterBox API and callbacks: https://github.com/klingo/ESO-LibShifterBox#api
 | resetFunc | function                 | -       | no  | function(customControl) our code to reset the 2 listBoxes now. customControl.dualListBox provides functions ClearLeftList(), ClearRightList(), AddEntriesToLeftList(listEntries), AddEntriesToRightList(listEntries)  end ,
 | refreshFunc | function                 | -       | no  | function(customControl) end -- function to call when panel/controls refresh (optional) ,
 | disabled            | boolean, function        | false   | no       | Determines if the duallistbox is disabled and its entries cannot be changed               
-| setupData | table | { ... see below at "SetupData description" ... } | yes  | --The overall dual list box control setup data
+| setupData | table | { ... see below at "SetupData description" ... } | yes  | The overall dual list box control setup data, containing width/height, and other parameters of LibShifterBox API/callbacks
 
 
 ## SetupData description
+|  property           |  type                    | default | required |                            description                                             |
+|:--------------------|:-------------------------|:--------|:---------|:-----------------------------------------------------------------------------------|
+| name                | string                   | -       | yes      | My DualListBox", string id or function returning a string                              |
+| width                | number | 50       | yes      | number or function returning a number for the width of both list boxes together. If > the width of the LAM control container then the width will be the LAM control container's width.
+| height               | number | 26       | yes      | number or function returning a number for the height of both list boxes together. minHeight of the LAM control needs to be >= this value! If > maxHeight then maxHeight of the LAM contro will be used.
+
 
 ## Examples
 ```lua
