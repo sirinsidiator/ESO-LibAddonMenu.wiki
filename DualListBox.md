@@ -19,14 +19,21 @@ LibShifterBox API and callbacks: https://github.com/klingo/ESO-LibShifterBox#api
 |  property           |  type                    | default | required |                            description                                             |
 |:--------------------|:-------------------------|:--------|:---------|:-----------------------------------------------------------------------------------|
 | type                | string                   | -       | yes      | The widget type of this control ("duallistbox")                                         |
-| name                | string                   | -       | yes      | My OrderListBox", string id or function returning a string                              |
-| getFunc        | function                 | -       | yes      | function() return db.listEntries, -- (table containing the list entries)                    |
-| setFunc        | function                 | -       | yes      | function(orderedListEntries) db.listEntries = orderedListEntries
+| name                | string                   | -       | yes      | My DualListBox", string id or function returning a string                              |
 | tooltip             | number, string, function | nil     | no       | "OrderListBox's tooltip text.", or string id or function returning a string                 |
+| reference      | string                   | nil     | no       | A unique global reference to the control
+|
 | width               | string                   | "full"  | no       | "full" or "half" width in the panel                                                
-| isExtraWide         | boolean                  | false   | no       | Draws the listbox extra wide
-| minHeight      | number                   | 125      | no       | number for the minimum height of this control. Standard is (rowMinHeight = 25) multiplied by 5
-| maxHeight      | number                   | 125     | no       | number for the maximum height of this control. Standard is (minHeight)
+| minHeight      | number                   | 125      | no       | number for the minimum height of this control. Standard is (rowMinHeight = 25) multiplied by 5 |
+| maxHeight      | number                   | 125     | no       | number for the maximum height of this control. Standard is (minHeight) |
+| getFuncLeftList| function                 | -       | yes      | function() return db.leftListTable, -- (table containing the list entries. The list entries of the left and right list combined MUST use unique keys!)                    |
+| setFuncLeftList| function                 | -       | yes      | function(listEntries) db.leftListTable = listEntries|                       |
+| getFuncRightList| function                | -       | yes      | function() return db.rightListTable, -- (table containing the list entries. The list entries of the left and right list combined MUST use unique keys!)                    |
+| setFuncRightList| function                | -       | yes      | function(listEntries) db.rightListTable= listEntries| |
+| defaultLeftList| table                    | -       | yes      | { [1] = "Test", [2] = "Test2" }   |
+| defaultRightList| table                   | -       | yes      | { [3] = "Value1", [4] = "Value2" }|
+
+
 | rowHeight      | number                   | 25      | no       | function() return db.rowHeightNumber end, --or number for the height of the row of the entries in listEntries. Default: 25 (optional)
 | rowTemplate      | String | "LAM2_Orderlistbox_<br>Widget_Scrolllist_Row" | no       | String or function returning String defining the XML virtual template control for a row of the listEntries (optional)
 | rowFont      | String | "ZoFontWinH4"      | no       |  String or function returning a String of the font to use for the row (optional),
@@ -44,8 +51,6 @@ LibShifterBox API and callbacks: https://github.com/klingo/ESO-LibShifterBox#api
 | disabled            | boolean, function        | false   | no       | Determines if the order listbox is disabled and its value cannot be changed               | warning             | number, string, function | nil     | no       | Shows a warning icon beside the button which has a tooltip with some warning text  
 | requiresReload | boolean                  | false   | no       | Appends a special warning text and shows a reload button if the value is changed        
 | default        | number, function         | nil     | no       | listEntries = defaults.listEntries , table of default date values (or default = defaultEntries, where defaultEntries is a table with the list entries) or a function that returns the list entries
-| helpUrl           | string, function      | -       | no       | A string URL "https://www.esoui.com", or a function that returns one |
-| reference      | string                   | nil     | no       | A unique global reference to the control
 
 ## Examples
 ```lua
