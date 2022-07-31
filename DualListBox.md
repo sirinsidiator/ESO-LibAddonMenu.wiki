@@ -21,9 +21,8 @@ LibShifterBox API and callbacks: https://github.com/klingo/ESO-LibShifterBox#api
 | type                | string                   | -       | yes      | The widget type of this control ("duallistbox")                                         |
 | name                | string                   | -       | yes      | My DualListBox", string id or function returning a string                              |
 | tooltip             | number, string, function | nil     | no       | "OrderListBox's tooltip text.", or string id or function returning a string                 |
-| reference      | string                   | nil     | no       | A unique global reference to the control
-|
-| width               | string                   | "full"  | no       | "full" or "half" width in the panel                                                
+| reference      | string                   | nil     | no       | A unique global reference to the control |
+| width               | string                   | "full"  | no       | "full" or "half" width in the panel    |                                            
 | minHeight      | number                   | 125      | no       | number for the minimum height of this control. Standard is (rowMinHeight = 25) multiplied by 5 |
 | maxHeight      | number                   | 125     | no       | number for the maximum height of this control. Standard is (minHeight) |
 | getFuncLeftList| function                 | -       | yes      | function() return db.leftListTable, -- (table containing the list entries. The list entries of the left and right list combined MUST use unique keys!)                    |
