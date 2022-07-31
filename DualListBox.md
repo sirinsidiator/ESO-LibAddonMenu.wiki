@@ -23,8 +23,8 @@ LibShifterBox API and callbacks: https://github.com/klingo/ESO-LibShifterBox#api
 | tooltip             | number, string, function | nil     | no       | "OrderListBox's tooltip text.", or string id or function returning a string                 |
 | reference      | string                   | nil     | no       | A unique global reference to the control 
 | width               | string                   | "full"  | no       | "full" or "half" width in the panel    |                                           
-| minHeight      | number                   | 125      | no       | number for the minimum height of this control. Standard is (rowMinHeight = 25) multiplied by 5 
-| maxHeight      | number                   | 125     | no       | number for the maximum height of this control. Standard is (minHeight) 
+| minHeight      | number                   | 26      | no       | number for the minimum height of this control. Standard is (rowMinHeight = 25) multiplied by 5 
+| maxHeight      | number                   | 4*minHeight     | no       | number for the maximum height of this control. Standard is (minHeight) 
 | getFuncLeftList| function                 | -       | yes      | function() return db.leftListTable, -- returning a table of the left list entries. The table returned MUST BE CHANGABLE via this pointer!
 | getFuncRightList| function                | -       | yes      | function() return db.rightListTable, -- returning a table of the right list entries. The table returned MUST BE CHANGABLE via this pointer!
 | setFuncLeftList| function                 | -       | yes      | function(listEntries) db.leftListTable = listEntries end -- Saving a table for the left list entries, where table uses a unique number (accross left & right list!) key and a String as value,
