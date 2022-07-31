@@ -50,6 +50,7 @@ LibShifterBox API and callbacks: https://github.com/klingo/ESO-LibShifterBox#api
 | showMoveAllButtons| boolean | yes       | no| the >> and << buttons to move all entries can be hidden if set to false (default = true). (optional)
 | dragDropEnabled| boolean  | yes       | no| entries can be moved between lsit with drag-and-drop (default = true)
 | sortEnabled| boolean | yes       | no| sorting of the entries can be disabled (default = true)
+| sortBy| string                   | "value"  | no       | sort the list by value or key (allowed are: "value" or "key")  (default = "value")                                              
 | _**leftList**_| table | { ... see below at "leftList description" ... } | yes  | The custom setup parameters of LibShifterBox left list
 | _**rightList**_| table | { ... see below at "rightList description" ... } | yes  | The custom setup parameters of LibShifterBox right list
 | _**callbackRegister**_| table | { ... see below at "callbackRegister description" ... } | yes  | The custom setup parameters of LibShifterBox callbacks
@@ -59,7 +60,10 @@ LibShifterBox API and callbacks: https://github.com/klingo/ESO-LibShifterBox#api
 ## leftList description
 |  property           |  type                    | default | required |                            description                                             |
 |:--------------------|:-------------------------|:--------|:---------|:-----------------------------------------------------------------------------------|
-| name                | string                   | -       | yes      | My DualListBox", string id or function returning a string                              
+| title | string                   | ""       | no | the title/header of the list (default = "")                          
+| rowHeight| number| 32       | no | the height of an individual row/entry (default = 32)                        
+| rowTemplateName| string                   | "ShifterBoxEntryTemplate"       | no| an individual XML (cirtual) control can be provided for the rows/entries (default = "ShifterBoxEntryTemplate"). (optional)
+
 
 ## rightList description
 See leftList description, the parameters at the rightList subtable are the same.
