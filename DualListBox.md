@@ -32,7 +32,8 @@ LibShifterBox API and callbacks: https://github.com/klingo/ESO-LibShifterBox#api
 | resetFunc | function                 | -       | no  | function(customControl) our code to reset the 2 listBoxes now. customControl.dualListBox provides functions ClearLeftList(), ClearRightList(), AddEntriesToLeftList(listEntries), AddEntriesToRightList(listEntries)  end ,
 | refreshFunc | function                 | -       | no  | function(customControl) end -- function to call when panel/controls refresh (optional) ,
 | disabled            | boolean, function        | false   | no       | Determines if the duallistbox is disabled and its entries cannot be changed               
-| setupData | table | { ... see below at "SetupData description" ... } | yes  | The overall dual list box control setup data, containing width/height, and other parameters of LibShifterBox API/callbacks
+|
+| setupData | table | { ... see below at "SetupData description" ... } | yes  | The overall dual list box control setup data, containing name, width/height, and other parameters of LibShifterBox API/callbacks in a subTable customSettings 
 
 
 ## SetupData description
@@ -41,6 +42,16 @@ LibShifterBox API and callbacks: https://github.com/klingo/ESO-LibShifterBox#api
 | name                | string                   | -       | yes      | My DualListBox", string id or function returning a string                              |
 | width                | number | 50       | yes      | number or function returning a number for the width of both list boxes together. If > the width of the LAM control container then the width will be the LAM control container's width.
 | height               | number | 26       | yes      | number or function returning a number for the height of both list boxes together. minHeight of the LAM control needs to be >= this value! If > maxHeight then maxHeight of the LAM contro will be used.
+|
+| customSettings | table | { ... see below at "customSettings description" ... } | yes  | The custom setzup parameters of LibShifterBox API/callbacks
+
+
+## customSettings description
+|  property           |  type                    | default | required |                            description                                             |
+|:--------------------|:-------------------------|:--------|:---------|:-----------------------------------------------------------------------------------|
+| showMoveAllButtons| boolean | yes       | no| the >> and << buttons to move all entries can be hidden if set to false (default = true). (optional)
+| dragDropEnabled| boolean  | yes       | no| entries can be moved between lsit with drag-and-drop (default = true)
+| sortEnabled| boolean | yes       | no| sorting of the entries can be disabled (default = true)
 
 
 ## Examples
