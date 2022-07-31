@@ -14,7 +14,7 @@
 [Addons using LAM2](Addons-using-LAM2)
 
 **External controls**  
-[DatePicker widget](https://www.esoui.com/downloads/info2932-LibAddonMenu-DatePickerwidget.html)<br>
-[OrderListBox widget](https://www.esoui.com/downloads/info3080-LibAddonMenu-OrderListBoxwidget.html)<br>
-[SoundSlider widget](https://www.esoui.com/downloads/info3346-LibAddonMenu-SoundSliderwidget.html)<br>
-[DualListBox widgt](https://www.esoui.com/forums/showthread.php?t=10188)
+[DatePicker widget](https://www.esoui.com/downloads/info2932)<br>
+[OrderListBox widget](https://www.esoui.com/downloads/info3080)<br>
+[SoundSlider widget](https://www.esoui.com/downloads/info3346)<br>
+[DualListBox widgt](https://www.esoui.com/downloads/info3434)
