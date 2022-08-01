@@ -27,7 +27,6 @@ You need to specify ALL possible entries with the parameter "choices".
 | noSelectionText| string                   | GetString(SI_KEEPRESOURCETYPE0)       | no      | String or function returning a string to show if no selection was done yet
 | multiSelectionTextFormatter| string                   | "<<1[$d Item/$d Items]>>"       | no | String pattern for function zo_strformat(multiSelectionTextFormat, numSelectedItems) to set the "selected item text"
 | tooltip             | table                    | -       | no       | "Dropdown's tooltip text.", or string id or function returning a string                 
-|
 | sort                | string                   | -       | no       | "name-up", "name-down", "numeric-up", "numeric-down", "value-up", "value-down", "numericvalue-up", "numericvalue-down". If  not provided, list will not be sorted. |
 | width               | string                   | "full"  | no       | "full" or "half" width in the dropdown                                                  |
 | scrollable          | boolean, number          | -       | no       | if set the dropdown will feature a scroll bar if there are a large amount of choices and limit the visible lines to the specified number or 10 if true is used |
