@@ -17,5 +17,5 @@
 [DatePicker widget](https://www.esoui.com/downloads/info2932)<br>
 [OrderListBox widget](https://www.esoui.com/downloads/info3080)<br>
 [SoundSlider widget](https://www.esoui.com/downloads/info3346)<br>
-[DualListBox widget](https://www.esoui.com/downloads/info3434)
+[DualListBox widget](https://www.esoui.com/downloads/info3434)<br>
 [MultiSelectDropdown widget](https://www.esoui.com/downloads/info3435)
