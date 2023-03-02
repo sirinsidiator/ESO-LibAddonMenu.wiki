@@ -20,7 +20,8 @@ https://www.esoui.com/downloads/info3346-LibAddonMenu-SoundSliderwidget.html
 | tooltip        | number, string, function | nil     | no       | The tooltip to display for the slider                                                   |
 | saveSoundIndex | boolean, function        | false   | no       | If set to false (default) the internal soundName will be saved. If set to true the selected sound's index will be saved to the SavedVariables (the index might change if sounds get inserted later!)       |
 | showSoundName  | boolean, function        | false   | no       | If set to true (default) the selected sound name will be shown at the label of the slider, and at the tooltip too        |
-| playSound      | boolean, function        | false   | no       | If set to true (default) the selected sound name will be played via function PlaySound        |
+| playSound      | boolean, function        | false   | no       | If set to true (default) the selected sound name will be played via function PlaySound. If playSoundData is provided then playSound will be automatically set to false!  |
+| playSoundDAta  | table, function          | nil     | no       | Table or function returning a table {number playCount, number delayInMS, number increaseVolume}. If this table is provided the chosen sound will be played playCount (default is 1) times after each other, with a delayInMS (default is 0) in milliseconds in between, and each played sound will be played increaseVolume times (directly at the same time) to increase the volume (default is 1, max is 10). |
 | requiresReload | boolean                  | false   | no       | Appends a special warning text and shows a reload button if the value is changed        |
 | disabled       | boolean, function        | false   | no       | Determines if the slider is disabled and its value cannot be changed                    |
 | width          | string                   | "full"  | no       | "full" or "half" width in the panel                                                     |
@@ -67,7 +68,8 @@ LAM:RegisterOptionControls(panelName, {
             type = 'soundslider',
             name = "My sound slider 1",
             tooltip = "This is a sound slider, number 1",
-            playSound = true, --play the sound upon selection
+			playSound = false, --play the sound upon selection (disabled as playSoundData was provided!)
+            playSoundData = {2, 500, 3}, -- play 2 times with a delay in between of 500ms, making the volume increase by 2 (same sound is played 2 times at the same time)
             showSoundName = true, --show the sound name at the slider's label and tooltip
             saveSoundIndex = false, -- save the sound name, not the index (index could change)
             getFunc = function()
