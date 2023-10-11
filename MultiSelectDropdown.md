@@ -16,7 +16,7 @@ You need to specify ALL possible entries with the parameter "choices".
 ## Data Table
 |  property           |  type                    | default | required |                            description                                                  |
 |:--------------------|:-------------------------|:--------|:---------|:----------------------------------------------------------------------------------------|
-| type                | string                   | -       | yes      | The widget type of this control ("dropdown")                                            |
+| type                | string                   | -       | yes      | The widget type of this control ("multiselectdropdown")                                            |
 | name                | string                   | -       | yes      | "My Dropdown", or string id or function returning a string                              |
 | choices             | table                    | -       | yes      | {"table", "of", "choices"}                                                              |
 | choicesValues       | table                    | -       | no       | {"foo", 2, "three"}, if specified, these values will get passed to setFunc instead      |
