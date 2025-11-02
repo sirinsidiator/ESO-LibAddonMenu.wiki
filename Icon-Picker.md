@@ -4,8 +4,8 @@
 | type            | string                   | -       | yes      | The widget type of this control ("iconpicker")                                     |
 | name            | string                   | -       | yes      | "My Icon Picker", string id or function returning a string                         |
 | choices         | table                    | -       | yes      | {"texture path 1", "texture path 2", "texture path 3"},                            |
-| getFunc         | function                 | -       | yes      | function() return db.r, db.g, db.b, db.a end, -- (alpha is optional)                    |
-| setFunc         | function                 | -       | yes      | function(r,g,b,a) db.r=r, db.g=g, db.b=b, db.a=a end, -- (alpha is optional)               |
+| getFunc         | function                 | -       | yes      | function() return db.icon end,|
+| setFunc         | function                 | -       | yes      | function(texturePath) db.icon = texturePath, 
 | tooltip         | number, string, function | nil     | no       | "Iconpicker Picker's tooltip text.", or string id or function returning a string                 |
 | choicesTooltips | table                    | -       | no       | {"icon tooltip 1", "icon tooltip 2", "icon tooltip 3"}, or array of string ids or array of functions returning a table |
 | maxColumns      | number                   | -       | no       | 5, number of icons in one row
