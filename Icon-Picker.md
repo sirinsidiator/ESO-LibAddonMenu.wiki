@@ -5,7 +5,7 @@
 | name            | string                   | -       | yes      | "My Icon Picker", string id or function returning a string                         |
 | choices         | table                    | -       | yes      | {"texture path 1", "texture path 2", "texture path 3"},                            |
 | getFunc         | function                 | -       | yes      | function() return db.icon end,|
-| setFunc         | function                 | -       | yes      | function(texturePath) db.icon = texturePath, 
+| setFunc         | function                 | -       | yes      | function(texturePath) db.icon = texturePath end, 
 | tooltip         | number, string, function | nil     | no       | "Iconpicker Picker's tooltip text.", or string id or function returning a string                 |
 | choicesTooltips | table                    | -       | no       | {"icon tooltip 1", "icon tooltip 2", "icon tooltip 3"}, or array of string ids or array of functions returning a table |
 | maxColumns      | number                   | -       | no       | 5, number of icons in one row
