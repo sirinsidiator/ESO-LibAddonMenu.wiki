@@ -19,8 +19,8 @@ https://www.esoui.com/downloads/info3346-LibAddonMenu-SoundSliderwidget.html
 | warning        | number, string, function | nil     | no       | Shows a warning icon beside the slider which has a tooltip with some warning text       |
 | tooltip        | number, string, function | nil     | no       | The tooltip to display for the slider                                                   |
 | saveSoundIndex | boolean, function        | false   | no       | If set to false (default) the internal soundName will be saved. If set to true the selected sound's index will be saved to the SavedVariables (the index might change if sounds get inserted later!)       |
-| showSoundName  | boolean, function        | false   | no       | If set to true (default) the selected sound name will be shown at the label of the slider, and at the tooltip too        |
-| playSound      | boolean, function        | false   | no       | If set to true (default) the selected sound name will be played via function PlaySound. If playSoundData is provided then playSound will be automatically set to false!  |
+| showSoundName  | boolean, function        | true    | no       | If set to true (default) the selected sound name will be shown at the label of the slider, and at the tooltip too        |
+| playSound      | boolean, function        | true    | no       | If set to true (default) the selected sound name will be played via function PlaySound. If playSoundData is provided then playSound will be automatically set to false!  |
 | playSoundData  | table, function          | nil     | no       | Table or function returning a table {number playCount, number delayInMS, number increaseVolume}. If this table is provided the chosen sound will be played playCount (default is 1) times after each other, with a delayInMS (default is 0) in milliseconds in between, and each played sound will be played increaseVolume times (directly at the same time) to increase the volume (default is 1, max is 10). |
 | showPlaySoundButton | boolean, function   | false   | no       | If true a button control will be shown next to the slider, which will preview the selected sound (based on playSoundData or playSound. If both are nil/false the button won't be shown) |
 | noAutomaticSoundPreview | boolean, function | false | no       | Only works if showPlaySoundButton is true! If true the automatic sound preview (based on playSoundData or playSound) will be disabled and only the sound preview button is shown |
@@ -29,9 +29,9 @@ https://www.esoui.com/downloads/info3346-LibAddonMenu-SoundSliderwidget.html
 | width          | string                   | "full"  | no       | "full" or "half" width in the panel                                                     |
 | reference      | string                   | nil     | no       | A unique global reference to the control                                                |
 | readOnly       | boolean                  | -       | no       | When true, you can use the slider, but you can't insert a value manually |
-| helpUrl           | string, function      | -       | no       | A string URL "https://www.esoui.com", or a function that returns one |
+| helpUrl        | string, function         | -       | no       | A string URL "https://www.esoui.com", or a function that returns one |
 | autoSelect*    | boolean                  | false   | no       | When set to true, everything in the input field will be selected when it gains focus    |
-| inputLocation* | string                   | "below" | no       | "below" or "right". Determines where the input field is shown.                          |
+| inputLocation* | string , function        | "below" | no       | "below" or "right". Determines where the input field is shown.                          |
 
 *This should not be used within the addon menu to ensure a consistent user experience and is for custom sliders outside of the addon menu only.
 
@@ -60,6 +60,16 @@ This method updates the warning of the slider based on the resolved value of the
 --Returns nilable:internal_sound_name String
 function ConvertLAMSoundSliderSoundIndexToName(soundIndex)
 ```
+
+
+## Callbacks
+CALLBACK_MANAGER fires the callback with name "LibAddonMenuSoundSlider_UpdateValue" if any sound value has changed at the LAM widget.
+The callback functions' parameters are
+```lua
+callbackFunction(LAMpanel, SoundSliderWidgetControl, soundIndex, soundName)
+```
+
+
 
 ## Examples
 ```lua
