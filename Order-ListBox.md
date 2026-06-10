@@ -48,8 +48,7 @@ Alternatively Show button to open a custom "add new entry" dialog with your own 
 | showPosition   | boolean, function        | false   | no       | or function returning a boolean (optional). Show the position number in front of the list entry
 | showValue | boolean, function        | false   | no       | or function returning a boolean (optional). Show the value of the entry after the list entry text, surrounded by []
 | showValueAtTooltip | boolean, function        | false   | no       | or function returning a boolean (optional). Show the value of the entry after the tooltip text, surrounded by []
-| addEntryDialog | table, function | nil | no | { title="Add new entry", text="Enter new text here", textType=TEXT_TYPE_ALL, buttonTexture="", maxInputCharacters=0, specialCharacters={"a", "b", "c"}, selectAll=false, defaultText="Type text here", validatesText=false, validator = function(text) return type(text) == "string" end, instructions=table (example See line below) } or function returning a table (optional). If the table exists: Add an "Add value" button to the list which opens a dialog. Inside the table you can pass in additional data and options to the ZO_Dialog dialog, e.g. title, text, editbox in dialog only accepts digits -> TEXT_TYPE_NUMERIC_UNSIGNED_INT, and other custom data
-    --> example instructions = ZO_ValidNameInstructions:New(GetControl(self, "NameInstructions"), nil, { NAME_RULE_TOO_SHORT, NAME_RULE_CANNOT_START_WITH_SPACE, NAME_RULE_MUST_END_WITH_LETTER })
+| addEntryDialog | table, function | nil | no | { title="Add new entry", text="Enter new text here", textType=TEXT_TYPE_ALL, buttonTexture="", maxInputCharacters=0, specialCharacters={"a", "b", "c"}, selectAll=false, defaultText="Type text here", validatesText=false, validator = function(text) return type(text) == "string" end, instructions=table (example See line below) } or function returning a table (optional). If the table exists: Add an "Add value" button to the list which opens a dialog. Inside the table you can pass in additional data and options to the ZO_Dialog dialog, e.g. title, text, editbox in dialog only accepts digits -> TEXT_TYPE_NUMERIC_UNSIGNED_INT, and other custom data --> example instructions = ZO_ValidNameInstructions:New(GetControl(self, "NameInstructions"), nil, { NAME_RULE_TOO_SHORT, NAME_RULE_CANNOT_START_WITH_SPACE, NAME_RULE_MUST_END_WITH_LETTER })
 | addCustomEntryDialog | table, function | nil | no | { title="Add new entry", buttonTexture="", customAddFunction = function(orderListBox, dialog) get new entry data from custom dialog XML controls and return text, value end, customSetupFunction = function(orderListBox, dialog) get the dialog's child controls which your XML tempalte added and populate entries into them, e.g. a dropdown/ZO_ComboBox end, validator = function(text) return type(text) == "string" end, XMLtemplate = "MyGlobalXMLDialogTemplateWithTitleAndCustomControls_InheritedFrom_ZO_CustomDialogBase_with_Accept_and_Cancel_buttons",  } or function returning a table (optional). If the table exists: Add an "Add value" button to the list which opens a custom XML dialog, with your XML template. The dialog has 2 buttons, 1 for accept and 1 for decline. It can have custom controls like a dropdown/slider/exitBox. You must specify a customAddFunction(orderListBoxObject, dialog) which returns text, value of the new added entry!
 | addEntryCallbackFunction | function | nil | no | function(orderListBox, newAddedEntry, orderListBoxData) return true end, -- (optional) function returning a boolean (true = added, false = not added) called as the entry get's added
 | showRemoveEntryButton | boolean, function | false | no | or function returning a boolean (optional). Show a button to remove the currently selected entry
@@ -117,4 +116,93 @@ settings.iconSortOrderEntries = {
             showRemoveEntryButton = true,
             askBeforeRemoveEntry = function() return true end
 },
+```
+
+XML custom control and code for addCustomEntryDialog:
+```lua
+----Example1 - Simple label at dialog
+------addCustomEntryDialog.XMLtemplate:
+            <TopLevelControl name="MyGlobalXMLDialogTemplateWithTitleAndCustomControls" inherits="ZO_CustomDialogBase" mouseEnabled="true" virtual="true">
+                <OnInitialized>
+                </OnInitialized>
+                <Controls>
+                    <!-- 1 custom control label with child name "Value" here -->
+                    <Label name="$(parent)Value" text="Hello!" verticalAlignment="CENTER" font="ZoFontWinH5" color="INTERFACE_COLOR_TYPE_TEXT_COLORS:INTERFACE_TEXT_COLOR_CONTEXT_HIGHLIGHT" maxLineCount="1">
+                        <Anchor point="TOPLEFT" relativePoint="TOPLEFT" offsetX="0" />
+                    </Label>
+                    <!-- 2 default buttons - mandatory! -->
+                    <Control name="$(parent)Cancel" inherits="ZO_CustomDialogButton"/>
+                    <Control name="$(parent)Accept" inherits="ZO_CustomDialogButton"/>
+                </Controls>
+            </TopLevelControl>
+
+------addCustomEntryDialog.customAddFunction:
+            customAddFunction = function(orderListBox, dialog)
+                --Get the child control "Value" -> the label
+                local value = dialog:GetNamedChild("Value")
+                if value then
+                    --Return the label's text as newText for the entry, and the value = nil (will be set automatically to current #listEntries + 1, if missing in returned 2nd parameter)
+                    return value:GetText(), nil
+                end
+            end,
+
+
+----Example2 - ZO_Combobox at dialog
+------addCustomEntryDialog.XMLtemplate:
+            <TopLevelControl name="MyGlobalXMLDialogTemplateWithTitleAndCustomControls" inherits="ZO_CustomDialogBase" mouseEnabled="true" virtual="true">
+                <OnInitialized>
+                </OnInitialized>
+                <Controls>
+                    <Control name="$(parent)Value" inherits="ZO_ComboBox" mouseEnabled="true">
+                        <Dimensions x="350" y="20" />
+                        <Anchor point="TOPLEFT" relativePoint="TOPLEFT" offsetX="30" offsetY="60" />
+                    </Control>
+                    <Control name="$(parent)Cancel" inherits="ZO_CustomDialogButton"/>
+                    <Control name="$(parent)Accept" inherits="ZO_CustomDialogButton"/>
+                </Controls>
+            </TopLevelControl>
+
+------addCustomEntryDialog.customAddFunction:
+            customAddFunction = function(orderListBox, dialog)
+                local comboBox = dialog:GetNamedChild("Value")
+                if comboBox then
+                    d(">found combobox")
+                    local dropdown = ZO_ComboBox_ObjectFromContainer(comboBox)
+                    local selectedItem = dropdown:GetSelectedItemData()
+                    if selectedItem ~= nil then
+                        d(">found combobox selectedItemData")
+                        local data = selectedItem.data or selectedItem
+                        return data.label or data.name or data.guildName, data.value or data.guildId
+                    end
+                end
+            end,
+
+------addCustomEntryDialog.customSetupFunction:
+            customSetupFunction = function(orderListBox, dialog)
+                local data = dialog.data
+                local comboBoxControl = dialog:GetNamedChild("Value")
+                if comboBoxControl then
+                    d(">found combobox")
+                    local dropdown = ZO_ComboBox_ObjectFromContainer(comboBoxControl)
+                    dropdown:SetSortsItems(false)
+                    dropdown:SetDropdownFont("ZoFontHeader")
+                    dropdown:SetSpacing(8)
+                    --Add current guilds to the dropdown
+                    local function OnCategorySelectionChanged(control, name, entry, selectionChanged)
+                        d("Selected guild: " .. tostring(entry.name))
+                    end
+                    for guildIndex=1, GetNumGuilds(), 1 do
+                        local guildId = GetGuildId(guildIndex)
+                        local guildName = GetGuildName(guildId)
+                        local entry = dropdown:CreateItemEntry(guildName, OnCategorySelectionChanged)
+                        entry.guildId = guildId
+                        entry.guildIndex = guildIndex
+                        entry.name = guildName
+                        dropdown:AddItem(entry, ZO_COMBOBOX_SUPPRESS_UPDATE)
+                    end
+                end
+            end,
+
+]]
+
 ```
